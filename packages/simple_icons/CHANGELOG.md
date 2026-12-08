@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.38.0](https://github.com/snapsl/flutter_icons/compare/simple_icons-v0.37.0...simple_icons-v0.38.0) (2026-12-08)
+
+
+### Features
+
+* **simple_icons:** update icons and font assets to v16.39.0 ([#595](https://github.com/snapsl/flutter_icons/issues/595)) ([e2b8e28](https://github.com/snapsl/flutter_icons/commit/e2b8e28357302e1b3e93c930ba85131b134041cc))
+
 ## [0.37.0](https://github.com/snapsl/flutter_icons/compare/simple_icons-v0.36.0...simple_icons-v0.37.0) (2026-12-01)
 
 
