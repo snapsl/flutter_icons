@@ -49514,6 +49514,330 @@ abstract final class TablerIcons {
     fontPackage: 'tabler_icons',
   );
 
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci12aWRlby1jb25mZXJlbmNlIj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNMyA2YTIgMiAwIDAgMSAyIC0yaDE0YTIgMiAwIDAgMSAyIDJ2MTJhMiAyIDAgMCAxIC0yIDJoLTE0YTIgMiAwIDAgMSAtMiAtMnYtMTIiLz4KICA8cGF0aCBkPSJNMTAgOS41YTIgMiAwIDEgMCA0IDBhMiAyIDAgMCAwIC00IDAiLz4KICA8cGF0aCBkPSJNOC41IDE5di0xLjVhMi41IDIuNSAwIDAgMSAyLjUgLTIuNWgyYTIuNSAyLjUgMCAwIDEgMi41IDIuNXYxLjUiLz4KICA8cGF0aCBkPSJNMyA5YTIgMiAwIDEgMSAwIDMiLz4KICA8cGF0aCBkPSJNMyAxNWgxLjVhMS41IDEuNSAwIDAgMSAxLjUgMS41djMuNSIvPgogIDxwYXRoIGQ9Ik0yMSA5YTIgMiAwIDEgMCAwIDMiLz4KICA8cGF0aCBkPSJNMjEgMTVoLTEuNWExLjUgMS41IDAgMCAwIC0xLjUgMS41djMuNSIvPgo8L3N2Zz4=)
+  ///
+  /// Tabler icon named "video-conference".
+  static const IconData videoConference = IconData(
+    0x1055a,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1zdW4tYXJyb3ctdXAiPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0xMiAzdjEuNSIvPgogIDxwYXRoIGQ9Ik0xMiAxOS41djEuNSIvPgogIDxwYXRoIGQ9Ik0zIDEyaDEuNSIvPgogIDxwYXRoIGQ9Ik0xOS41IDEyaDEuNSIvPgogIDxwYXRoIGQ9Ik01LjYgNS42bDEgMSIvPgogIDxwYXRoIGQ9Ik0xOC40IDUuNmwtMSAxIi8+CiAgPHBhdGggZD0iTTE4LjQgMTguNGwtMSAtMSIvPgogIDxwYXRoIGQ9Ik01LjYgMTguNGwxIC0xIi8+CiAgPHBhdGggZD0iTTEyIDh2OCIvPgogIDxwYXRoIGQ9Ik05IDExbDMgLTNsMyAzIi8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "sun-arrow-up".
+  static const IconData sunArrowUp = IconData(
+    0x1055b,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1yb3RhdGUta2V5Ij4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNMTMgNC4wNWE4IDggMCAwIDEgNi45NSA2Ljk1Ii8+CiAgPHBhdGggZD0iTTEwLjE4NyAxOS43OTJhOCA4IDAgMCAxIC0xLjE4NyAtMTUuMjQybS01IC0uNWg1djUiLz4KICA8cGF0aCBkPSJNMTcgMjBsLTEgLTEiLz4KICA8cGF0aCBkPSJNMTguNTg2IDE4LjQxNGEyIDIgMCAwIDAgMi44MjggLTIuODI4YTIgMiAwIDEgMCAtMi44MjggMi44MjgiLz4KICA8cGF0aCBkPSJNMTQgMjFsMSAxbDMuNSAtMy41Ii8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "rotate-key".
+  static const IconData rotateKey = IconData(
+    0x1055c,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1udW1iZXItMTAwLWRvdHMiPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0zLjUgNC41bDEuNSAtMS41djciLz4KICA8cGF0aCBkPSJNOC41IDV2M2EyIDIgMCAxIDAgNCAwdi0zYTIgMiAwIDEgMCAtNCAwIi8+CiAgPHBhdGggZD0iTTE2LjUgNXYzYTIgMiAwIDEgMCA0IDB2LTNhMiAyIDAgMSAwIC00IDAiLz4KICA8cGF0aCBkPSJNMyAxNHYuMDEiLz4KICA8cGF0aCBkPSJNNi42IDE0di4wMSIvPgogIDxwYXRoIGQ9Ik0xMC4yIDE0di4wMSIvPgogIDxwYXRoIGQ9Ik0xMy44IDE0di4wMSIvPgogIDxwYXRoIGQ9Ik0xNy40IDE0di4wMSIvPgogIDxwYXRoIGQ9Ik0yMSAxNHYuMDEiLz4KICA8cGF0aCBkPSJNMyAxNy41di4wMSIvPgogIDxwYXRoIGQ9Ik02LjYgMTcuNXYuMDEiLz4KICA8cGF0aCBkPSJNMTAuMiAxNy41di4wMSIvPgogIDxwYXRoIGQ9Ik0xMy44IDE3LjV2LjAxIi8+CiAgPHBhdGggZD0iTTE3LjQgMTcuNXYuMDEiLz4KICA8cGF0aCBkPSJNMjEgMTcuNXYuMDEiLz4KICA8cGF0aCBkPSJNMyAyMXYuMDEiLz4KICA8cGF0aCBkPSJNNi42IDIxdi4wMSIvPgogIDxwYXRoIGQ9Ik0xMC4yIDIxdi4wMSIvPgogIDxwYXRoIGQ9Ik0xMy44IDIxdi4wMSIvPgogIDxwYXRoIGQ9Ik0xNy40IDIxdi4wMSIvPgogIDxwYXRoIGQ9Ik0yMSAyMXYuMDEiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "number-100-dots".
+  static const IconData number100Dots = IconData(
+    0x1055d,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1naWZ0LW9wZW4iPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik01IDE3djNhMSAxIDAgMCAwIDEgMWgxMi4wMDNhLjk5NyAuOTk3IDAgMCAwIC45OTcgLTF2LTciLz4KICA8cGF0aCBkPSJNMTIgMTV2NiIvPgogIDxwYXRoIGQ9Ik0zLjU3MiA5LjlsMTAuMzM2IC0zLjc2M2ExIDEgMCAwIDEgMS4yODIgLjU5OGwuNjg0IDEuODc5YTEgMSAwIDAgMSAtLjU5OCAxLjI4MmwtMTAuMzM2IDMuNzYyYTEgMSAwIDAgMSAtMS4yODIgLS41OThsLS42ODQgLTEuODhhMSAxIDAgMCAxIC41OTggLTEuMjgiLz4KICA8cGF0aCBkPSJNNS45MiA5LjA0NGExLjc1IDEuNzUgMCAwIDEgLTEuMTk2IC0zLjI4OWMuNjI4IC0uMTc3IDEuMzQgLS4wNTggMi4wNTMgLjM0M3MxLjM5MyAxLjA2OCAxLjk2MyAxLjkyYy0uMTEyIC0xLjAxOCAtLjAxOCAtMS45NjcgLjI3IC0yLjczMmMuMjg3IC0uNzY1IC43NTcgLTEuMzE1IDEuMzUyIC0xLjU4M2ExLjc1IDEuNzUgMCAwIDEgMS4xOTcgMy4yODkiLz4KICA8cGF0aCBkPSJNMTcgM3YxIi8+CiAgPHBhdGggZD0iTTE5IDZsMSAtMSIvPgogIDxwYXRoIGQ9Ik0yMCA5aDEiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "gift-open".
+  static const IconData giftOpen = IconData(
+    0x1055e,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LXJlc2lzdG9yLWllYyI+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTYgOWgxMnY2aC0xMnYtNiIvPgogIDxwYXRoIGQ9Ik0yIDEyaDQiLz4KICA8cGF0aCBkPSJNMTggMTJoNCIvPgo8L3N2Zz4=)
+  ///
+  /// Tabler icon named "circuit-resistor-iec".
+  static const IconData circuitResistorIec = IconData(
+    0x1055f,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjbGVzLWRvdHMiPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0xMCA1YTIgMiAwIDEgMCA0IDBhMiAyIDAgMCAwIC00IDAiLz4KICA8cGF0aCBkPSJNMyAxMmEyIDIgMCAxIDAgNCAwYTIgMiAwIDAgMCAtNCAwIi8+CiAgPHBhdGggZD0iTTE3IDEyYTIgMiAwIDEgMCA0IDBhMiAyIDAgMCAwIC00IDAiLz4KICA8cGF0aCBkPSJNMTAgMTlhMiAyIDAgMSAwIDQgMGEyIDIgMCAwIDAgLTQgMCIvPgogIDxwYXRoIGQ9Ik0zLjUgNC41YTEgMSAwIDEgMCAyIDBhMSAxIDAgMCAwIC0yIDAiLz4KICA8cGF0aCBkPSJNMTguNSA0LjVhMSAxIDAgMSAwIDIgMGExIDEgMCAwIDAgLTIgMCIvPgogIDxwYXRoIGQ9Ik0xOC41IDE5LjVhMSAxIDAgMSAwIDIgMGExIDEgMCAwIDAgLTIgMCIvPgogIDxwYXRoIGQ9Ik0zLjUgMTkuNWExIDEgMCAxIDAgMiAwYTEgMSAwIDAgMCAtMiAwIi8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "circles-dots".
+  static const IconData circlesDots = IconData(
+    0x10560,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1icmFuZC1zdGFiaWxpdHktYWkiPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0xMy41IDYuNWMtMSAtMS4xIC0yLjkgLTIuNSAtNS41IC0yLjVjLTMgMCAtNSAxLjUgLTUgNGMwIDIuMiAxLjYgMy4zIDQuMiAzLjlsMS42IC40YzIuNiAuNiA0LjIgMS43IDQuMiAzLjljMCAyLjUgLTIgNCAtNSA0Yy0yLjYgMCAtNC41IC0xLjQgLTUuNSAtMi41Ii8+CiAgPHBhdGggZD0iTTE4LjUgMThhMSAxIDAgMSAwIDIgMGExIDEgMCAxIDAgLTIgMCIvPgo8L3N2Zz4=)
+  ///
+  /// Tabler icon named "brand-stability-ai".
+  static const IconData brandStabilityAi = IconData(
+    0x10561,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1icmFuZC1xd2VuIj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNNy43MyA3LjMybDIuMzkgLTQuMjRsMi40MSAwbDEuMiAyLjFsNC42NSAwbDEuMjMgMi4xNGwtMS4yMyAyLjE0bC05LjQyIDBsLTEuMjMgLTIuMTQiLz4KICA8cGF0aCBkPSJNMTguNDkgMTAuNjNsMi40NyA0LjJsLTEuMiAyLjA3bC0yLjQyIC0uMDFsLTIuMzMgNC4wM2wtMi40NyAwbC0xLjIzIC0yLjE0bDQuNzEgLTguMTVsMi40NyAwIi8+CiAgPHBhdGggZD0iTTEwLjI0IDE4LjI5bC00Ljg3IC4wNGwtMS4yIC0yLjA3bDEuMjIgLTIuMDlsLTIuMzMgLTQuMDNsMS4yMyAtMi4xNGwyLjQ3IDBsNC43MSA4LjE1bC0xLjIzIDIuMTQiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "brand-qwen".
+  static const IconData brandQwen = IconData(
+    0x10562,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1icmFuZC1taWRqb3VybmV5Ij4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNNSAzYzIuNCAxLjIgNS4yIDMuNSA2LjcgNi4yYy45IDEuMyAxLjUgMi42IDEuOCAzLjhjLTMgLS43IC01LjggLS41IC04LjcgLjRjMS4yIC0xLjggMS42IC0zLjUgMS41IC01LjNjLS4xIC0xLjggLS42IC0zLjUgLTEuMyAtNS4xIi8+CiAgPHBhdGggZD0iTTEwIDQuNWMzLjIgMS41IDYuMyA0LjYgNy41IDguNCIvPgogIDxwYXRoIGQ9Ik0zIDE2LjZsMTggLTEuMSIvPgogIDxwYXRoIGQ9Ik0zIDIwYzEuNSAtLjggMyAtLjggNC41IDBzMyAuOCA0LjUgMHMzIC0uOCA0LjUgMHMzIC44IDQuNSAwIi8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "brand-midjourney".
+  static const IconData brandMidjourney = IconData(
+    0x10563,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1icmFuZC1odWdnaW5nLWZhY2UiPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik01Ljg3IDE2LjE0YTggOCAwIDEgMSAxMi4yNiAwIi8+CiAgPHBhdGggZD0iTTkgOS41YTEgMSAwIDAgMSAyIDAiLz4KICA8cGF0aCBkPSJNMTMgOS41YTEgMSAwIDAgMSAyIDAiLz4KICA8cGF0aCBkPSJNOS41IDEyLjVhMi41IDIuNSAwIDAgMCA1IDBoLTUiLz4KICA8cGF0aCBkPSJNNy4xNiAxNS4xOWMuNjYgLjU3IDEuMTUgMS40OCAxLjY0IDIuNDZjLjY2IDEuMzEgLjI1IDIuNDYgLS45OSAyLjg3Yy0xLjMxIC40MSAtMi45NSAuMjUgLTQuMSAtLjQxYy0uNTcgLS4zMyAtLjQ5IC0uOSAuMTcgLS45OWMtLjc0IC0uMzMgLS45IC0uOTggLS4yNSAtMS4xNGMtLjY2IC0uNDkgLS40OSAtMS4xNSAuMjUgLTEuMDdsMS42NCAuNzRjLjE2IC0uODIgLjU3IC0xLjggLjk4IC0yLjNjLjE2IC0uMjUgLjQ5IC0uMzMgLjY2IC0uMTYiLz4KICA8cGF0aCBkPSJNMTYuODQgMTUuMTljLS42NiAuNTcgLTEuMTUgMS40OCAtMS42NCAyLjQ2Yy0uNjYgMS4zMSAtLjI1IDIuNDYgLjk5IDIuODdjMS4zMSAuNDEgMi45NSAuMjUgNC4xIC0uNDFjLjU3IC0uMzMgLjQ5IC0uOSAtLjE3IC0uOTljLjc0IC0uMzMgLjkgLS45OCAuMjUgLTEuMTRjLjY2IC0uNDkgLjQ5IC0xLjE1IC0uMjUgLTEuMDdsLTEuNjQgLjc0Yy0uMTYgLS44MiAtLjU3IC0xLjggLS45OCAtMi4zYy0uMTYgLS4yNSAtLjQ5IC0uMzMgLS42NiAtLjE2Ii8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "brand-hugging-face".
+  static const IconData brandHuggingFace = IconData(
+    0x10564,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1icmFuZC1ncm9rIj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNMyAyMWMyIC0xLjggMy42OSAtNC4yIDIuOTQgLTUuNWE3IDcgMCAwIDEgNy44NyAtMTAuMjYiLz4KICA8cGF0aCBkPSJNMjEgM2MtMiAxLjggLTMuNjkgNC4yIC0yLjk0IDUuNWE3IDcgMCAwIDEgLTcuODcgMTAuMjYiLz4KICA8cGF0aCBkPSJNOS43IDE0LjNsMTEuMyAtMTEuMyIvPgo8L3N2Zz4=)
+  ///
+  /// Tabler icon named "brand-grok".
+  static const IconData brandGrok = IconData(
+    0x10565,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1icmFuZC1nb29nbGUtZ2VtaW5pIj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNMTIgM2ExMiAxMiAwIDAgMCA5IDlhMTIgMTIgMCAwIDAgLTkgOWExMiAxMiAwIDAgMCAtOSAtOWExMiAxMiAwIDAgMCA5IC05Ii8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "brand-google-gemini".
+  static const IconData brandGoogleGemini = IconData(
+    0x10566,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1icmFuZC1kZWVwc2VlayI+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTExLjggNS4yYzEuOSAuOCAzLjYgMi4zIDUgNC40YzEgLjkgMS43IDIuNCAxLjcgNGMwIDEuNyAtMS4zIDMuMiAtMy41IDQuMmMtMS42IDEgLTMuNSAxLjUgLTUuNSAxLjRjLTMuOCAtLjIgLTYuNiAtMy40IC02LjUgLTcuMmMwIC0yLjMgMSAtNC4zIDIuNiAtNS42YzEuOCAtMS40IDQgLTEuOSA2LjIgLTEuMiIvPgogIDxwYXRoIGQ9Ik0xNi44IDkuNmMtLjkgLTEuMyAtMS4yIC0zIC0uOCAtNC44Yy45IC42IDEuNyAxLjUgMi4xIDIuNmMuOSAtLjkgMi4xIC0xLjQgMy40IC0xLjRjLS40IDIgLTIuMyAzLjUgLTQuNyAzLjYiLz4KICA8cGF0aCBkPSJNMy4xIDExYzMuNiAwIDYuMiAxLjYgOCA0LjJjMSAxLjUgMi4zIDIuNCAzLjkgMi42Ii8+CiAgPHBhdGggZD0iTTEyLjggMTEuNmguMDEiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "brand-deepseek".
+  static const IconData brandDeepseek = IconData(
+    0x10567,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1icmFuZC1jb2hlcmUiPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik03Ljk1IDEyLjlhNC45NSA0Ljk1IDAgMCAxIDAgLTkuOWg5LjZhMy4xNSAzLjE1IDAgMCAxIDMuMTUgMy4xNWMwIDEuNSAtLjggMi41IC0yLjMgMy4yYy0yLjQgMS4zIC01LjcgMi42IC03LjQgMy4yYy0xLjQgLjQgLTIuNSAuMzUgLTMuMDUgLjM1Ii8+CiAgPHBhdGggZD0iTTMgMTguNmEyLjQgMi40IDAgMSAwIDQuOCAwYTIuNCAyLjQgMCAxIDAgLTQuOCAwIi8+CiAgPHBhdGggZD0iTTExLjEgMTcuOWEzIDMgMCAwIDEgMS44NSAtMi43N2wzIC0xLjI1YzIuNCAtMSA1LjA1IC43NSA1LjA1IDMuMzVhMy42NSAzLjY1IDAgMCAxIC0zLjY1IDMuNjVoLTMuMjVhMyAzIDAgMCAxIC0zIC0yLjk4Ii8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "brand-cohere".
+  static const IconData brandCohere = IconData(
+    0x10568,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1icmFuZC1jbGF1ZGUiPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0xMiAxMmgtOC44NCIvPgogIDxwYXRoIGQ9Ik0xMiAxMmwtNy40OCAtNC44NiIvPgogIDxwYXRoIGQ9Ik0xMiAxMmwtMy45NSAtOC4wOSIvPgogIDxwYXRoIGQ9Ik0xMiAxMmwxLjQ4IC04LjQxIi8+CiAgPHBhdGggZD0iTTEyIDEybDUuODUgLTYuNzIiLz4KICA8cGF0aCBkPSJNMTIgMTJsOC42OSAtMS4yMiIvPgogIDxwYXRoIGQ9Ik0xMiAxMmw4LjY4IDIuMzMiLz4KICA8cGF0aCBkPSJNMTIgMTJsNi44OSA1Ljc5Ii8+CiAgPHBhdGggZD0iTTEyIDEybDQuMTIgNy43NiIvPgogIDxwYXRoIGQ9Ik0xMiAxMmwtLjQ3IDguOTMiLz4KICA8cGF0aCBkPSJNMTIgMTJsLTQuOTYgNy4zNiIvPgogIDxwYXRoIGQ9Ik0xMiAxMmwtNyA0LjcyIi8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "brand-claude".
+  static const IconData brandClaude = IconData(
+    0x10569,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1icmFuZC1hbnRocm9waWMiPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik00IDE5bDUuNSAtMTRsNS41IDE0Ii8+CiAgPHBhdGggZD0iTTUuNiAxNWg3LjgiLz4KICA8cGF0aCBkPSJNMTQgNWw1LjUgMTQiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "brand-anthropic".
+  static const IconData brandAnthropic = IconData(
+    0x1056a,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1icmFjZXMtaWYiPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik03IDNoLTFhMiAyIDAgMCAwIC0yIDJ2NS41ODZhMSAxIDAgMCAxIC0uMjkzIC43MDdsLS43MDcgLjcwN2wuNzA3IC43MDdhMSAxIDAgMCAxIC4yOTMgLjcwN3Y1LjU4NmEyIDIgMCAwIDAgMiAyaDEiLz4KICA8cGF0aCBkPSJNMTcgM2gxYTIgMiAwIDAgMSAyIDJ2NS41ODZhMSAxIDAgMCAwIC4yOTMgLjcwN2wuNzA3IC43MDdsLS43MDcgLjcwN2ExIDEgMCAwIDAgLS4yOTMgLjcwN3Y1LjU4NmEyIDIgMCAwIDEgLTIgMmgtMSIvPgogIDxwYXRoIGQ9Ik04LjUgOHY4Ii8+CiAgPHBhdGggZD0iTTEyIDE2di04aDMuNSIvPgogIDxwYXRoIGQ9Ik0xMiAxMmgzLjUiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "braces-if".
+  static const IconData bracesIf = IconData(
+    0x1056b,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci11bmlmb3JtLWRpc3RyaWJ1dGlvbiI+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTMgMTZoNHYtMTFoMTB2MTFoNCIvPgogIDxwYXRoIGQ9Ik0zIDIwaDE4Ii8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "uniform-distribution".
+  static const IconData uniformDistribution = IconData(
+    0x1056c,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci10cmlhbmd1bGFyLWRpc3RyaWJ1dGlvbiI+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTMgMTZoM2w2IC0xMmw2IDEyaDMiLz4KICA8cGF0aCBkPSJNMyAyMGgxOCIvPgo8L3N2Zz4=)
+  ///
+  /// Tabler icon named "triangular-distribution".
+  static const IconData triangularDistribution = IconData(
+    0x1056d,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1zcXVhcmUtY29ybmVyLXRvcC1yaWdodCI+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTIxIDE3djJhMiAyIDAgMCAxIC0yIDJoLTE0YTIgMiAwIDAgMSAtMiAtMnYtMTRhMiAyIDAgMCAxIDIgLTJoMiIvPgogIDxwYXRoIGQ9Ik0yMCAxM2gtMmExIDEgMCAwIDEgLTEgLTF2LTRhMSAxIDAgMCAwIC0xIC0xaC00YTEgMSAwIDAgMSAtMSAtMXYtMmExIDEgMCAwIDEgMSAtMWg3YTIgMiAwIDAgMSAyIDJ2N2ExIDEgMCAwIDEgLTEgMSIvPgo8L3N2Zz4=)
+  ///
+  /// Tabler icon named "square-corner-top-right".
+  static const IconData squareCornerTopRight = IconData(
+    0x1056e,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1zcXVhcmUtY29ybmVyLXRvcC1sZWZ0Ij4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNMyAxN3YyYTIgMiAwIDAgMCAyIDJoMTRhMiAyIDAgMCAwIDIgLTJ2LTE0YTIgMiAwIDAgMCAtMiAtMmgtMiIvPgogIDxwYXRoIGQ9Ik00IDEzaDJhMSAxIDAgMCAwIDEgLTF2LTRhMSAxIDAgMCAxIDEgLTFoNGExIDEgMCAwIDAgMSAtMXYtMmExIDEgMCAwIDAgLTEgLTFoLTdhMiAyIDAgMCAwIC0yIDJ2N2ExIDEgMCAwIDAgMSAxIi8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "square-corner-top-left".
+  static const IconData squareCornerTopLeft = IconData(
+    0x1056f,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1zcXVhcmUtY29ybmVyLWJvdHRvbS1yaWdodCI+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTIxIDd2LTJhMiAyIDAgMCAwIC0yIC0yaC0xNGEyIDIgMCAwIDAgLTIgMnYxNGEyIDIgMCAwIDAgMiAyaDIiLz4KICA8cGF0aCBkPSJNMjAgMTFoLTJhMSAxIDAgMCAwIC0xIDF2NGExIDEgMCAwIDEgLTEgMWgtNGExIDEgMCAwIDAgLTEgMXYyYTEgMSAwIDAgMCAxIDFoN2EyIDIgMCAwIDAgMiAtMnYtN2ExIDEgMCAwIDAgLTEgLTEiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "square-corner-bottom-right".
+  static const IconData squareCornerBottomRight = IconData(
+    0x10570,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1zcXVhcmUtY29ybmVyLWJvdHRvbS1sZWZ0Ij4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNMyA3di0yYTIgMiAwIDAgMSAyIC0yaDE0YTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxIC0yIDJoLTIiLz4KICA8cGF0aCBkPSJNNCAxMWgyYTEgMSAwIDAgMSAxIDF2NGExIDEgMCAwIDAgMSAxaDRhMSAxIDAgMCAxIDEgMXYyYTEgMSAwIDAgMSAtMSAxaC03YTIgMiAwIDAgMSAtMiAtMnYtN2ExIDEgMCAwIDEgMSAtMSIvPgo8L3N2Zz4=)
+  ///
+  /// Tabler icon named "square-corner-bottom-left".
+  static const IconData squareCornerBottomLeft = IconData(
+    0x10571,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1yb3V0ZS10ZXh0Ij4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNMyA1YTIgMiAwIDEgMCA0IDBhMiAyIDAgMSAwIC00IDAiLz4KICA8cGF0aCBkPSJNMTcgMTlhMiAyIDAgMSAwIDQgMGEyIDIgMCAxIDAgLTQgMCIvPgogIDxwYXRoIGQ9Ik01IDd2OWEzIDMgMCAwIDAgMyAzaDUiLz4KICA8cGF0aCBkPSJNMTkgMTd2LTlhMyAzIDAgMCAwIC0zIC0zaC01Ii8+CiAgPHBhdGggZD0iTTkgMTBoNiIvPgogIDxwYXRoIGQ9Ik05IDE0aDMiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "route-text".
+  static const IconData routeText = IconData(
+    0x10572,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1yb2JvdC11c2VyIj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNMTIgMnYyIi8+CiAgPHBhdGggZD0iTTggNGg4YTQgNCAwIDAgMSA0IDR2MWE0IDQgMCAwIDEgLTQgNGgtOGE0IDQgMCAwIDEgLTQgLTR2LTFhNCA0IDAgMCAxIDQgLTQiLz4KICA8cGF0aCBkPSJNOSA3LjV2MiIvPgogIDxwYXRoIGQ9Ik0xNSA3LjV2MiIvPgogIDxwYXRoIGQ9Ik04IDIxaDhhMSAxIDAgMCAwIDEgLTFhNSAzIDAgMCAwIC0xMCAwYTEgMSAwIDAgMCAxIDEiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "robot-user".
+  static const IconData robotUser = IconData(
+    0x10573,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1waW4tb2ZmIj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNMTUgNC41bC0zLjI1IDMuMjUiLz4KICA8cGF0aCBkPSJNOS4xODIgOS4xODJsLTIuMTgyIC44MThsLTEuNSAxLjVsNyA3bDEuNSAtMS41bC44MTggLTIuMTgyIi8+CiAgPHBhdGggZD0iTTE2LjI1IDEyLjI1bDMuMjUgLTMuMjUiLz4KICA8cGF0aCBkPSJNOSAxNWwtNC41IDQuNSIvPgogIDxwYXRoIGQ9Ik0xNC41IDRsNS41IDUuNSIvPgogIDxwYXRoIGQ9Ik0zIDNsMTggMTgiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "pin-off".
+  static const IconData pinOff = IconData(
+    0x10574,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1nYXVzc2lhbi1kaXN0cmlidXRpb24iPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0zIDE2YzUgMCA1LjUgLTEyIDkgLTEyczQgMTIgOSAxMiIvPgogIDxwYXRoIGQ9Ik0zIDIwaDE4Ii8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "gaussian-distribution".
+  static const IconData gaussianDistribution = IconData(
+    0x10575,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1idWlsZGluZy1nYXJhZ2UiPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik01IDEybC0yIDBsOSAtOWw5IDlsLTIgMCIvPgogIDxwYXRoIGQ9Ik01IDEydjdhMiAyIDAgMCAwIDIgMmgxMGEyIDIgMCAwIDAgMiAtMnYtNyIvPgogIDxwYXRoIGQ9Ik05IDIxdi03YTEgMSAwIDAgMSAxIC0xaDRhMSAxIDAgMCAxIDEgMXY3Ii8+CiAgPHBhdGggZD0iTTkgMTdoNiIvPgo8L3N2Zz4=)
+  ///
+  /// Tabler icon named "building-garage".
+  static const IconData buildingGarage = IconData(
+    0x10576,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1ib3gtc2hhcGVzIj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNNCAxM2gxNnY1YTMgMyAwIDAgMSAtMyAzaC0xMGEzIDMgMCAwIDEgLTMgLTN2LTUiLz4KICA8cGF0aCBkPSJNMTAuNiAxM2wxLjEgLTIuMmwtMS42IC0zLjJsMy41IC41bDIuNiAtMi41bC42IDMuNmwzLjIgMS42bC0zLjIgMS42bC0uMSAuNiIvPgogIDxwYXRoIGQ9Ik01LjUgM2wyLjUgMi41bC0yLjUgMi41bC0yLjUgLTIuNWwyLjUgLTIuNSIvPgogIDxwYXRoIGQ9Ik0xMiA0di4wMSIvPgo8L3N2Zz4=)
+  ///
+  /// Tabler icon named "box-shapes".
+  static const IconData boxShapes = IconData(
+    0x10577,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1ib3JkZXItYWxsLXNwbGl0LXZlcnRpY2FsIj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNOSA0aC0zYTIgMiAwIDAgMCAtMiAydjEyYTIgMiAwIDAgMCAyIDJoMyIvPgogIDxwYXRoIGQ9Ik00IDEyaDUiLz4KICA8cGF0aCBkPSJNMTUgNGgzYTIgMiAwIDAgMSAyIDJ2MTJhMiAyIDAgMCAxIC0yIDJoLTMiLz4KICA8cGF0aCBkPSJNMTUgMTJoNSIvPgo8L3N2Zz4=)
+  ///
+  /// Tabler icon named "border-all-split-vertical".
+  static const IconData borderAllSplitVertical = IconData(
+    0x10578,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1ib3JkZXItYWxsLXNwbGl0LWhvcml6b250YWwiPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik00IDl2LTNhMiAyIDAgMCAxIDIgLTJoMTJhMiAyIDAgMCAxIDIgMnYzIi8+CiAgPHBhdGggZD0iTTEyIDR2NSIvPgogIDxwYXRoIGQ9Ik00IDE1djNhMiAyIDAgMCAwIDIgMmgxMmEyIDIgMCAwIDAgMiAtMnYtMyIvPgogIDxwYXRoIGQ9Ik0xMiAxNXY1Ii8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "border-all-split-horizontal".
+  static const IconData borderAllSplitHorizontal = IconData(
+    0x10579,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1ib3JkZXItYWxsLW9wZW4tdG9wIj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNNCA3djExYTIgMiAwIDAgMCAyIDJoMTJhMiAyIDAgMCAwIDIgLTJ2LTExIi8+CiAgPHBhdGggZD0iTTQgMTJoMTYiLz4KICA8cGF0aCBkPSJNMTIgN3YxMyIvPgo8L3N2Zz4=)
+  ///
+  /// Tabler icon named "border-all-open-top".
+  static const IconData borderAllOpenTop = IconData(
+    0x1057a,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1ib3JkZXItYWxsLW9wZW4tcmlnaHQiPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0xNyA0aC0xMWEyIDIgMCAwIDAgLTIgMnYxMmEyIDIgMCAwIDAgMiAyaDExIi8+CiAgPHBhdGggZD0iTTQgMTJoMTMiLz4KICA8cGF0aCBkPSJNMTIgNHYxNiIvPgo8L3N2Zz4=)
+  ///
+  /// Tabler icon named "border-all-open-right".
+  static const IconData borderAllOpenRight = IconData(
+    0x1057b,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1ib3JkZXItYWxsLW9wZW4tbGVmdCI+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTcgNGgxMWEyIDIgMCAwIDEgMiAydjEyYTIgMiAwIDAgMSAtMiAyaC0xMSIvPgogIDxwYXRoIGQ9Ik03IDEyaDEzIi8+CiAgPHBhdGggZD0iTTEyIDR2MTYiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "border-all-open-left".
+  static const IconData borderAllOpenLeft = IconData(
+    0x1057c,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1ib3JkZXItYWxsLW9wZW4tYm90dG9tIj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNNCAxN3YtMTFhMiAyIDAgMCAxIDIgLTJoMTJhMiAyIDAgMCAxIDIgMnYxMSIvPgogIDxwYXRoIGQ9Ik00IDEyaDE2Ii8+CiAgPHBhdGggZD0iTTEyIDR2MTMiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "border-all-open-bottom".
+  static const IconData borderAllOpenBottom = IconData(
+    0x1057d,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
   /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJncmF5IiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItZmlsbGVkIGljb24tdGFibGVyLWRyb3BsZXQiPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0xMC43MDggMi4zNzJhMi4zODIgMi4zODIgMCAwIDAgLS43MSAuNjg2bC00Ljg5MiA3LjI2Yy0xLjk4MSAzLjMxNCAtMS4yMiA3LjQ2NiAxLjc2NyA5Ljg4MmMyLjk2OSAyLjQwMiA3LjI4NiAyLjQwMiAxMC4yNTQgMGMyLjk4NyAtMi40MTYgMy43NDggLTYuNTY5IDEuNzk1IC05LjgzNmwtNC45MTkgLTcuMzA2Yy0uNzIyIC0xLjA3NSAtMi4xOTIgLTEuMzc2IC0zLjI5NSAtLjY4NnoiLz4KPC9zdmc+)
   ///
   /// Tabler icon named "droplet".
@@ -67342,6 +67666,42 @@ abstract final class TablerIcons {
     chartGantt,
     brainCircuit,
     brainAi,
+    videoConference,
+    sunArrowUp,
+    rotateKey,
+    number100Dots,
+    giftOpen,
+    circuitResistorIec,
+    circlesDots,
+    brandStabilityAi,
+    brandQwen,
+    brandMidjourney,
+    brandHuggingFace,
+    brandGrok,
+    brandGoogleGemini,
+    brandDeepseek,
+    brandCohere,
+    brandClaude,
+    brandAnthropic,
+    bracesIf,
+    uniformDistribution,
+    triangularDistribution,
+    squareCornerTopRight,
+    squareCornerTopLeft,
+    squareCornerBottomRight,
+    squareCornerBottomLeft,
+    routeText,
+    robotUser,
+    pinOff,
+    gaussianDistribution,
+    buildingGarage,
+    boxShapes,
+    borderAllSplitVertical,
+    borderAllSplitHorizontal,
+    borderAllOpenTop,
+    borderAllOpenRight,
+    borderAllOpenLeft,
+    borderAllOpenBottom,
     droplet_filled,
     shieldHalf_filled,
     badge_filled,
