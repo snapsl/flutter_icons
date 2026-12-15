@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.22.0](https://github.com/snapsl/flutter_icons/compare/tabler_icons-v0.21.0...tabler_icons-v0.22.0) (2026-12-15)
+
+
+### Features
+
+* **tabler_icons:** update icons and font assets to v3.57.0 ([#604](https://github.com/snapsl/flutter_icons/issues/604)) ([cc38628](https://github.com/snapsl/flutter_icons/commit/cc3862814909ea070abd70210b9703e1c93e52b9))
+
 ## [0.21.0](https://github.com/snapsl/flutter_icons/compare/tabler_icons-v0.20.0...tabler_icons-v0.21.0) (2026-12-08)
 
 
