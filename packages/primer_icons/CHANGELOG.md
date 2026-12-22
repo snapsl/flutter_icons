@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.9.0](https://github.com/snapsl/flutter_icons/compare/primer_icons-v0.8.0...primer_icons-v0.9.0) (2026-12-22)
+
+
+### Features
+
+* **primer_icons:** update icons and font assets to v19.44.0 ([#619](https://github.com/snapsl/flutter_icons/issues/619)) ([2919dd9](https://github.com/snapsl/flutter_icons/commit/2919dd93fff375bf927e8afd786fc65c0ec1b994))
+
 ## [0.8.0](https://github.com/snapsl/flutter_icons/compare/primer_icons-v0.7.0...primer_icons-v0.8.0) (2026-12-01)
 
 
