@@ -6854,11 +6854,29 @@ abstract final class OctIcons {
     fontPackage: 'primer_icons',
   );
 
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDE2IDE2IiBmaWxsPSJncmF5Ij48cGF0aCBkPSJNMCAxLjc1QzAgLjc4NC43ODQgMCAxLjc1IDBoMy41QzYuMjE2IDAgNyAuNzg0IDcgMS43NXYzLjVBMS43NSAxLjc1IDAgMCAxIDUuMjUgN0g0djRhMSAxIDAgMCAwIDEgMWg0di0xLjI1QzkgOS43ODQgOS43ODQgOSAxMC43NSA5aDMuNWMuOTY2IDAgMS43NS43ODQgMS43NSAxLjc1djMuNUExLjc1IDEuNzUgMCAwIDEgMTQuMjUgMTZoLTMuNUExLjc1IDEuNzUgMCAwIDEgOSAxNC4yNXYtLjc1SDVBMi41IDIuNSAwIDAgMSAyLjUgMTFWN2gtLjc1QTEuNzUgMS43NSAwIDAgMSAwIDUuMjVabTEuNzUtLjI1YS4yNS4yNSAwIDAgMC0uMjUuMjV2My41YzAgLjEzOC4xMTIuMjUuMjUuMjVoMy41YS4yNS4yNSAwIDAgMCAuMjUtLjI1di0zLjVhLjI1LjI1IDAgMCAwLS4yNS0uMjVabTkgOWEuMjUuMjUgMCAwIDAtLjI1LjI1djMuNWMwIC4xMzguMTEyLjI1LjI1LjI1aDMuNWEuMjUuMjUgMCAwIDAgLjI1LS4yNXYtMy41YS4yNS4yNSAwIDAgMC0uMjUtLjI1Wk0xMi4yNjkuMTYzYS4yNDguMjQ4IDAgMCAxIC40NjYgMGwuMjM4LjY0OGEzLjczIDMuNzMgMCAwIDAgMi4yMTggMi4yMTlsLjY0OS4yMzhhLjI0OS4yNDkgMCAwIDEgMCAuNDY3bC0uNjQ5LjIzOGEzLjczIDMuNzMgMCAwIDAtMi4yMTggMi4yMThsLS4yMzguNjQ5YS4yNDguMjQ4IDAgMCAxLS40NjYgMGwtLjIzOS0uNjQ5YTMuNzMgMy43MyAwIDAgMC0yLjIxOC0yLjIxOGwtLjY0OS0uMjM4YS4yNDkuMjQ5IDAgMCAxIDAtLjQ2N2wuNjQ5LS4yMzhBMy43MyAzLjczIDAgMCAwIDEyLjAzLjgxMXoiLz48L3N2Zz4=)
+  ///
+  /// Primer icon named "workflow-ai-16".
+  static const IconData workflowAi16 = IconData(
+    0xed03,
+    fontFamily: 'OctIcons',
+    fontPackage: 'primer_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJncmF5Ij48cGF0aCBkPSJNMSAzYTIgMiAwIDAgMSAyLTJoNi41YTIgMiAwIDAgMSAyIDJ2Ni41YTIgMiAwIDAgMS0yIDJIN3Y0LjA2M0M3IDE2LjM1NSA3LjY0NCAxNyA4LjQzOCAxN0gxMi41di0yLjVhMiAyIDAgMCAxIDItMkgyMWEyIDIgMCAwIDEgMiAyVjIxYTIgMiAwIDAgMS0yIDJoLTYuNWEyIDIgMCAwIDEtMi0ydi0yLjVIOC40MzdBMi45NCAyLjk0IDAgMCAxIDUuNSAxNS41NjJWMTEuNUgzYTIgMiAwIDAgMS0yLTJabTItLjVhLjUuNSAwIDAgMC0uNS41djYuNWEuNS41IDAgMCAwIC41LjVoNi41YS41LjUgMCAwIDAgLjUtLjVWM2EuNS41IDAgMCAwLS41LS41Wk0xNC41IDE0YS41LjUgMCAwIDAtLjUuNVYyMWEuNS41IDAgMCAwIC41LjVIMjFhLjUuNSAwIDAgMCAuNS0uNXYtNi41YS41LjUgMCAwIDAtLjUtLjVabTMuMjQ4LTEyLjVhLjMzLjMzIDAgMCAxIC4xOTIuMDYxLjMzLjMzIDAgMCAxIC4xMjQuMTYxbC4zMjMuODhhNS4wNSA1LjA1IDAgMCAwIDMuMDA4IDMuMDA3bC44NzkuMzIzYS4zMy4zMyAwIDAgMSAuMjIxLjMxNi4zNC4zNCAwIDAgMS0uMjIxLjMxNmwtLjg3OS4zMjNhNSA1IDAgMCAwLTEuODM2IDEuMTcyIDUgNSAwIDAgMC0xLjE3MiAxLjgzNmwtLjMyMy44NzlhLjMzLjMzIDAgMCAxLS4zMTYuMjIxLjMzLjMzIDAgMCAxLS4zMTYtLjIyMWwtLjMyMy0uODc5YTUuMDUgNS4wNSAwIDAgMC0zLjAwNy0zLjAwOGwtLjg4LS4zMjNhLjMzNy4zMzcgMCAwIDEgMC0uNjMybC44OC0uMzIzYTUuMSA1LjEgMCAwIDAgMS44MzYtMS4xNzEgNS4xIDUuMSAwIDAgMCAxLjE3MS0xLjgzNmwuMzIzLS44OGEuMzMuMzMgMCAwIDEgLjMxNi0uMjIyIi8+PC9zdmc+)
+  ///
+  /// Primer icon named "workflow-ai-24".
+  static const IconData workflowAi24 = IconData(
+    0xed04,
+    fontFamily: 'OctIcons',
+    fontPackage: 'primer_icons',
+  );
+
   /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDE2IDE2IiBmaWxsPSJncmF5Ij48cGF0aCBkPSJNMS43NSA3YS43NDcuNzQ3IDAgMCAwLS41My4yMi43NDcuNzQ3IDAgMCAwIDAgMS4wNmMuMTQuMTQxLjMzMS4yMi41My4yMmgxMGMuNDY0IDAgLjkwOS4xODQgMS4yMzcuNTEzYTEuNzQ2IDEuNzQ2IDAgMCAxIDAgMi40NzRBMS43NDYgMS43NDYgMCAwIDEgMTEuNzUgMTJoLTEuNDY0di0uNDY0YS42NzUuNjc1IDAgMCAwLS4zNzUtLjYwNy42ODcuNjg3IDAgMCAwLS43MTEuMDY0bC0xLjYxOSAxLjIxNGEuNjc5LjY3OSAwIDAgMCAwIDEuMDg2TDkuMiAxNC41MDdhLjY4My42ODMgMCAwIDAgLjcxMS4wNjQuNjg1LjY4NSAwIDAgMCAuMzc1LS42MDdWMTMuNWgxLjQ2NEEzLjI0NyAzLjI0NyAwIDAgMCAxNSAxMC4yNSAzLjI0NyAzLjI0NyAwIDAgMCAxMS43NSA3aC0xMFpNMSAyLjc1YzAtLjE5OS4wNzktLjM5LjIyLS41M0EuNzQ3Ljc0NyAwIDAgMSAxLjc1IDJoMTIuNWMuMTk5IDAgLjM5LjA3OS41My4yMmEuNzQ3Ljc0NyAwIDAgMSAwIDEuMDYuNzQ3Ljc0NyAwIDAgMS0uNTMuMjJIMS43NWEuNzQ3Ljc0NyAwIDAgMS0uNTMtLjIyLjc0Ny43NDcgMCAwIDEtLjIyLS41M1pNMS43NSAxMmgzLjVjLjE5OSAwIC4zOS4wNzkuNTMuMjJhLjc0Ny43NDcgMCAwIDEgMCAxLjA2Ljc0Ny43NDcgMCAwIDEtLjUzLjIyaC0zLjVhLjc0Ny43NDcgMCAwIDEtLjUzLS4yMi43NDcuNzQ3IDAgMCAxIDAtMS4wNi43NDcuNzQ3IDAgMCAxIC41My0uMjJaIi8+PC9zdmc+)
   ///
   /// Primer icon named "wrap-16".
   static const IconData wrap16 = IconData(
-    0xed03,
+    0xed05,
     fontFamily: 'OctIcons',
     fontPackage: 'primer_icons',
   );
@@ -6867,7 +6885,7 @@ abstract final class OctIcons {
   ///
   /// Primer icon named "wrap-24".
   static const IconData wrap24 = IconData(
-    0xed04,
+    0xed06,
     fontFamily: 'OctIcons',
     fontPackage: 'primer_icons',
   );
@@ -6876,7 +6894,7 @@ abstract final class OctIcons {
   ///
   /// Primer icon named "x-12".
   static const IconData x12 = IconData(
-    0xed05,
+    0xed07,
     fontFamily: 'OctIcons',
     fontPackage: 'primer_icons',
   );
@@ -6885,7 +6903,7 @@ abstract final class OctIcons {
   ///
   /// Primer icon named "x-16".
   static const IconData x16 = IconData(
-    0xed06,
+    0xed08,
     fontFamily: 'OctIcons',
     fontPackage: 'primer_icons',
   );
@@ -6894,7 +6912,7 @@ abstract final class OctIcons {
   ///
   /// Primer icon named "x-24".
   static const IconData x24 = IconData(
-    0xed07,
+    0xed09,
     fontFamily: 'OctIcons',
     fontPackage: 'primer_icons',
   );
@@ -6903,7 +6921,7 @@ abstract final class OctIcons {
   ///
   /// Primer icon named "x-circle-16".
   static const IconData xCircle16 = IconData(
-    0xed08,
+    0xed0a,
     fontFamily: 'OctIcons',
     fontPackage: 'primer_icons',
   );
@@ -6912,7 +6930,7 @@ abstract final class OctIcons {
   ///
   /// Primer icon named "x-circle-24".
   static const IconData xCircle24 = IconData(
-    0xed09,
+    0xed0b,
     fontFamily: 'OctIcons',
     fontPackage: 'primer_icons',
   );
@@ -6921,7 +6939,7 @@ abstract final class OctIcons {
   ///
   /// Primer icon named "x-circle-fill-12".
   static const IconData xCircleFill12 = IconData(
-    0xed0a,
+    0xed0c,
     fontFamily: 'OctIcons',
     fontPackage: 'primer_icons',
   );
@@ -6930,7 +6948,7 @@ abstract final class OctIcons {
   ///
   /// Primer icon named "x-circle-fill-16".
   static const IconData xCircleFill16 = IconData(
-    0xed0b,
+    0xed0d,
     fontFamily: 'OctIcons',
     fontPackage: 'primer_icons',
   );
@@ -6939,7 +6957,7 @@ abstract final class OctIcons {
   ///
   /// Primer icon named "x-circle-fill-24".
   static const IconData xCircleFill24 = IconData(
-    0xed0c,
+    0xed0e,
     fontFamily: 'OctIcons',
     fontPackage: 'primer_icons',
   );
@@ -6948,7 +6966,7 @@ abstract final class OctIcons {
   ///
   /// Primer icon named "zap-16".
   static const IconData zap16 = IconData(
-    0xed0d,
+    0xed0f,
     fontFamily: 'OctIcons',
     fontPackage: 'primer_icons',
   );
@@ -6957,7 +6975,7 @@ abstract final class OctIcons {
   ///
   /// Primer icon named "zap-24".
   static const IconData zap24 = IconData(
-    0xed0e,
+    0xed10,
     fontFamily: 'OctIcons',
     fontPackage: 'primer_icons',
   );
@@ -6966,7 +6984,7 @@ abstract final class OctIcons {
   ///
   /// Primer icon named "zoom-in-16".
   static const IconData zoomIn16 = IconData(
-    0xed0f,
+    0xed11,
     fontFamily: 'OctIcons',
     fontPackage: 'primer_icons',
   );
@@ -6975,7 +6993,7 @@ abstract final class OctIcons {
   ///
   /// Primer icon named "zoom-in-24".
   static const IconData zoomIn24 = IconData(
-    0xed10,
+    0xed12,
     fontFamily: 'OctIcons',
     fontPackage: 'primer_icons',
   );
@@ -6984,7 +7002,7 @@ abstract final class OctIcons {
   ///
   /// Primer icon named "zoom-out-16".
   static const IconData zoomOut16 = IconData(
-    0xed11,
+    0xed13,
     fontFamily: 'OctIcons',
     fontPackage: 'primer_icons',
   );
@@ -6993,7 +7011,7 @@ abstract final class OctIcons {
   ///
   /// Primer icon named "zoom-out-24".
   static const IconData zoomOut24 = IconData(
-    0xed12,
+    0xed14,
     fontFamily: 'OctIcons',
     fontPackage: 'primer_icons',
   );
@@ -7765,6 +7783,8 @@ abstract final class OctIcons {
     webhook16,
     workflow16,
     workflow24,
+    workflowAi16,
+    workflowAi24,
     wrap16,
     wrap24,
     x12,
