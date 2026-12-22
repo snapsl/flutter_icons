@@ -44622,7 +44622,7 @@ abstract final class TablerIcons {
   ///
   /// Tabler icon named "connection".
   static const IconData connection = IconData(
-    0x101f3,
+    0x10582,
     fontFamily: 'TablerIcons',
     fontPackage: 'tabler_icons',
   );
@@ -46486,15 +46486,6 @@ abstract final class TablerIcons {
   /// Tabler icon named "snail".
   static const IconData snail = IconData(
     0x102c9,
-    fontFamily: 'TablerIcons',
-    fontPackage: 'tabler_icons',
-  );
-
-  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1wZW5jaWwtcnVsZXIiPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik00IDIwaDRsMTAuNSAtMTAuNWEyLjgyOCAyLjgyOCAwIDEgMCAtNCAtNGwtMTAuNSAxMC41djQiLz4KICA8cGF0aCBkPSJNMTMuNSA2LjVsNCA0Ii8+CiAgPHBhdGggZD0iTTcuMyAxMS4zbC00LjMgLTQuM2w0IC00bDQuMyA0LjMiLz4KICA8cGF0aCBkPSJNOCA3bDEuNSAtMS41Ii8+CiAgPHBhdGggZD0iTTEyLjcgMTYuN2w0LjMgNC4zbDQgLTRsLTQuMyAtNC4zIi8+CiAgPHBhdGggZD0iTTE3IDE2bDEuNSAtMS41Ii8+Cjwvc3ZnPg==)
-  ///
-  /// Tabler icon named "pencil-ruler".
-  static const IconData pencilRuler = IconData(
-    0x102ca,
     fontFamily: 'TablerIcons',
     fontPackage: 'tabler_icons',
   );
@@ -49834,6 +49825,681 @@ abstract final class TablerIcons {
   /// Tabler icon named "border-all-open-bottom".
   static const IconData borderAllOpenBottom = IconData(
     0x1057d,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci11cmFudXMiPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik02IDR2OSIvPgogIDxwYXRoIGQ9Ik0xOCA0djkiLz4KICA8cGF0aCBkPSJNNiA4LjVoMTIiLz4KICA8cGF0aCBkPSJNMTIgNHYxMS41Ii8+CiAgPHBhdGggZD0iTTkuNSAxOGEyLjUgMi41IDAgMSAwIDUgMGEyLjUgMi41IDAgMSAwIC01IDAiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "uranus".
+  static const IconData uranus = IconData(
+    0x1057e,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1zZWxmLWhvc3RpbmciPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik00IDExaC0ybDEwIC05bDEwIDloLTIiLz4KICA8cGF0aCBkPSJNNCAxMXY5YTIgMiAwIDAgMCAyIDJoMTJhMiAyIDAgMCAwIDIgLTJ2LTkiLz4KICA8cGF0aCBkPSJNOSA5aDZhMiAyIDAgMCAxIDIgMnYxYTIgMiAwIDAgMSAtMiAyaC02YTIgMiAwIDAgMSAtMiAtMnYtMWEyIDIgMCAwIDEgMiAtMiIvPgogIDxwYXRoIGQ9Ik05IDE0aDZhMiAyIDAgMCAxIDIgMnYxYTIgMiAwIDAgMSAtMiAyaC02YTIgMiAwIDAgMSAtMiAtMnYtMWEyIDIgMCAwIDEgMiAtMiIvPgogIDxwYXRoIGQ9Ik05Ljc1IDExLjVoLjAxIi8+CiAgPHBhdGggZD0iTTEzIDExLjVoMS4yNSIvPgogIDxwYXRoIGQ9Ik05Ljc1IDE2LjVoLjAxIi8+CiAgPHBhdGggZD0iTTEzIDE2LjVoMS4yNSIvPgo8L3N2Zz4=)
+  ///
+  /// Tabler icon named "self-hosting".
+  static const IconData selfHosting = IconData(
+    0x1057f,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1zYXR1cm4iPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik05IDN2MTMiLz4KICA8cGF0aCBkPSJNNiA2aDYiLz4KICA8cGF0aCBkPSJNOSAxMmEzLjUgMy41IDAgMCAxIDcgMGMwIDIuNSAtMyA0IC0zIDZhMS41IDEuNSAwIDAgMCAzIDEuNSIvPgo8L3N2Zz4=)
+  ///
+  /// Tabler icon named "saturn".
+  static const IconData saturn = IconData(
+    0x10580,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1wbHV0byI+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTYgNGE2IDYgMCAwIDAgMTIgMCIvPgogIDxwYXRoIGQ9Ik0xMCA1YTIgMiAwIDEgMCA0IDBhMiAyIDAgMSAwIC00IDAiLz4KICA8cGF0aCBkPSJNMTIgMTB2MTEiLz4KICA8cGF0aCBkPSJNOSAxN2g2Ii8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "pluto".
+  static const IconData pluto = IconData(
+    0x10581,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1uZXB0dW5lIj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNNiA1djNhNiA2IDAgMCAwIDEyIDB2LTMiLz4KICA8cGF0aCBkPSJNMTIgNHYxNyIvPgogIDxwYXRoIGQ9Ik05IDE4aDYiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "neptune".
+  static const IconData neptune = IconData(
+    0x10583,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1tZXJjdXJ5Ij4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNOSAzYTMgMyAwIDAgMCA2IDAiLz4KICA8cGF0aCBkPSJNOC41IDEyYTMuNSAzLjUgMCAxIDAgNyAwYTMuNSAzLjUgMCAxIDAgLTcgMCIvPgogIDxwYXRoIGQ9Ik0xMiAxNS41djUuNSIvPgogIDxwYXRoIGQ9Ik05LjUgMTguNWg1Ii8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "mercury".
+  static const IconData mercury = IconData(
+    0x10584,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1sdW5hci1ub2RlIj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNOCAxNWE2IDYgMCAxIDEgOCAwIi8+CiAgPHBhdGggZD0iTTUgMTcuNWEyIDIgMCAxIDAgNCAwYTIgMiAwIDEgMCAtNCAwIi8+CiAgPHBhdGggZD0iTTE1IDE3LjVhMiAyIDAgMSAwIDQgMGEyIDIgMCAxIDAgLTQgMCIvPgo8L3N2Zz4=)
+  ///
+  /// Tabler icon named "lunar-node".
+  static const IconData lunarNode = IconData(
+    0x10585,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1qdXBpdGVyIj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNNSA4YTMgMyAwIDEgMSA1IDIuMmwtNSA2LjhoMTQiLz4KICA8cGF0aCBkPSJNMTYgNHYxNyIvPgo8L3N2Zz4=)
+  ///
+  /// Tabler icon named "jupiter".
+  static const IconData jupiter = IconData(
+    0x10586,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1mYXVjZXQiPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik00IDloMTFhNSA1IDAgMCAxIDUgNXYyaC00di0yYTEgMSAwIDAgMCAtMSAtMWgtMTEiLz4KICA8cGF0aCBkPSJNNCA3djgiLz4KICA8cGF0aCBkPSJNMTAgOXYtNCIvPgogIDxwYXRoIGQ9Ik03IDVoNiIvPgogIDxwYXRoIGQ9Ik0xOCAyMHYuMDEiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "faucet".
+  static const IconData faucet = IconData(
+    0x10587,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jb25qdW5jdGlvbiI+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTYgMTRhNCA0IDAgMSAwIDggMGE0IDQgMCAxIDAgLTggMCIvPgogIDxwYXRoIGQ9Ik0xMi44IDExLjJsNS4yIC01LjIiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "conjunction".
+  static const IconData conjunction = IconData(
+    0x10588,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1icmFuZC1uZ2lueCI+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTE5Ljg3NSA2LjI3YTIuMjI1IDIuMjI1IDAgMCAxIDEuMTI1IDEuOTQ4djcuMjg0YzAgLjgwOSAtLjQ0MyAxLjU1NSAtMS4xNTggMS45NDhsLTYuNzUgNC4yN2EyLjI2OSAyLjI2OSAwIDAgMSAtMi4xODQgMGwtNi43NSAtNC4yN2EyLjIyNSAyLjIyNSAwIDAgMSAtMS4xNTggLTEuOTQ4di03LjI4NWMwIC0uODA5IC40NDMgLTEuNTU0IDEuMTU4IC0xLjk0N2w2Ljc1IC0zLjk4YTIuMzMgMi4zMyAwIDAgMSAyLjI1IDBsNi43NSAzLjk4aC0uMDMzIi8+CiAgPHBhdGggZD0iTTkgMTZ2LThsNiA4di04Ii8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "brand-nginx".
+  static const IconData brandNginx = IconData(
+    0x10589,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1icmFuZC1saW51eCI+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTguNSA3YTMuNSAzLjUgMCAwIDEgNyAwYzAgMiAxLjEgMy44IDIgNWwzIDRsLTEuNSAtMWMwIDMuNSAtMyA2IC03IDZzLTcgLTIuNSAtNyAtNmwtMS41IDFsMyAtNGMuOSAtMS4yIDIgLTMgMiAtNSIvPgogIDxwYXRoIGQ9Ik0xMS4yNSAxMGwuNzUgLS41bC43NSAuNWwtLjc1IC41bC0uNzUgLS41Ii8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "brand-linux".
+  static const IconData brandLinux = IconData(
+    0x1058a,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1icmFuZC1saW51eC1taW50Ij4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNMyAxMmE5IDkgMCAxIDAgMTggMGE5IDkgMCAxIDAgLTE4IDAiLz4KICA8cGF0aCBkPSJNNyA5djQuNWEyLjUgMi41IDAgMCAwIDIuNSAyLjVoNGEyLjUgMi41IDAgMCAwIDIuNSAtMi41di0zYTEuNSAxLjUgMCAwIDAgLTMgMHYyLjUiLz4KICA8cGF0aCBkPSJNMTAgMTN2LTIuNWExLjUgMS41IDAgMCAxIDMgMCIvPgo8L3N2Zz4=)
+  ///
+  /// Tabler icon named "brand-linux-mint".
+  static const IconData brandLinuxMint = IconData(
+    0x1058b,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1icmFuZC1rYWxpLWxpbnV4Ij4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNMy41IDQuOWMzIC0uODUgNiAtLjEgOCAuNTVjLjQ1IC4xNSAuNzUgLjggLjg3NSAxLjNsLjg3NSAzLjUiLz4KICA8cGF0aCBkPSJNMyA4Ljc1YzMuMiAtMSA2LjUgLTEuMjUgOS43NSAtLjUiLz4KICA8cGF0aCBkPSJNNC41IDEyLjc1YzIuOCAtMiA1LjUgLTMuMyA4LjUgLTMuNSIvPgogIDxwYXRoIGQ9Ik0xMy4yNSAxMC4yNWMxLjQgLS4zIDIuOCAtLjMgNC4yNSAuMjVjLjUgLjE5IDEgLjQ3NSAxLjUgLjg1Yy4zMyAuMjUgLjY3IC41NSAxIC45aC0uNSIvPgogIDxwYXRoIGQ9Ik0xNy41IDEwLjVsLTEgLTIuMjVsMi41IDMuMSIvPgogIDxwYXRoIGQ9Ik0xMy4yNSAxMC4yNWMtLjkgLjUgLTEuMyAxLjMgLTEuMyAyLjJjMCAxLjQgMS4yIDIuMyAyLjggMi4zNWMuOCAuMDIgMS40IC0uMDIgMiAuMDVjMi42IC4zIDQuMiAxLjQ1IDQuMiAzLjI1Ii8+CiAgPHBhdGggZD0iTTE0Ljc1IDE0LjhjMS40IC4wNSAyLjMgLjcgMi43IDEuOWMuMyAuOSAuMzUgMS45IC4zNSAzLjE1Ii8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "brand-kali-linux".
+  static const IconData brandKaliLinux = IconData(
+    0x1058c,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1icmFuZC1mZWRvcmEiPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0xMiAyMWgtN2EyIDIgMCAwIDEgLTIgLTJ2LTdhOSA5IDAgMSAxIDkgOSIvPgogIDxwYXRoIGQ9Ik0xNS4yNjggNy43MzJhMi41IDIuNSAwIDAgMCAtNC4yNjggMS43Njh2NWEyLjUgMi41IDAgMSAxIC0yLjUgLTIuNWg1LjUiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "brand-fedora".
+  static const IconData brandFedora = IconData(
+    0x1058d,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1icmFuZC1iYXNoIj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNMTkuODc1IDYuMjdhMi4yMjUgMi4yMjUgMCAwIDEgMS4xMjUgMS45NDh2Ny4yODRjMCAuODA5IC0uNDQzIDEuNTU1IC0xLjE1OCAxLjk0OGwtNi43NSA0LjI3YTIuMjY5IDIuMjY5IDAgMCAxIC0yLjE4NCAwbC02Ljc1IC00LjI3YTIuMjI1IDIuMjI1IDAgMCAxIC0xLjE1OCAtMS45NDh2LTcuMjg1YzAgLS44MDkgLjQ0MyAtMS41NTQgMS4xNTggLTEuOTQ3bDYuNzUgLTMuOThhMi4zMyAyLjMzIDAgMCAxIDIuMjUgMGw2Ljc1IDMuOThoLS4wMzMiLz4KICA8cGF0aCBkPSJNMTIgOWgtMi41YTEuNSAxLjUgMCAwIDAgMCAzaDFhMS41IDEuNSAwIDAgMSAwIDNoLTIuNSIvPgogIDxwYXRoIGQ9Ik0xMCA4djEiLz4KICA8cGF0aCBkPSJNMTAgMTV2MSIvPgogIDxwYXRoIGQ9Ik0xNC41IDE1aDIiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "brand-bash".
+  static const IconData brandBash = IconData(
+    0x1058e,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1icmFuZC1hcmNoLWxpbnV4Ij4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNMTIgM2wtOSAxOGMyIC0xLjUgNCAtMi43IDYgLTMuNWMwIC0yLjUgMS4zIC00IDMgLTRzMyAxLjUgMyA0YzIgLjggNCAyIDYgMy41bC05IC0xOCIvPgo8L3N2Zz4=)
+  ///
+  /// Tabler icon named "brand-arch-linux".
+  static const IconData brandArchLinux = IconData(
+    0x1058f,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LXdpcmUtY3Jvc3NpbmciPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0xMiAydjIwIi8+CiAgPHBhdGggZD0iTTIgMTJoNmE0IDQgMCAwIDEgOCAwaDYiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "circuit-wire-crossing".
+  static const IconData circuitWireCrossing = IconData(
+    0x10590,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LXdhdHRtZXRlciI+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTUgMTJhNyA3IDAgMSAwIDE0IDBhNyA3IDAgMSAwIC0xNCAwIi8+CiAgPHBhdGggZD0iTTUgMTJoLTMiLz4KICA8cGF0aCBkPSJNMTkgMTJoMyIvPgogIDxwYXRoIGQ9Ik05LjUgOS41bDEuMjUgNWwxLjI1IC00bDEuMjUgNGwxLjI1IC01Ii8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "circuit-wattmeter".
+  static const IconData circuitWattmeter = IconData(
+    0x10591,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LXRyaWFjIj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNMiAxMGg2Ii8+CiAgPHBhdGggZD0iTTE2IDEwaDYiLz4KICA8cGF0aCBkPSJNOCAzdjE0Ii8+CiAgPHBhdGggZD0iTTE2IDN2MTRsMyAzdjIiLz4KICA8cGF0aCBkPSJNOCAzbDggMy41bC04IDMuNSIvPgogIDxwYXRoIGQ9Ik0xNiAxMGwtOCAzLjVsOCAzLjUiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "circuit-triac".
+  static const IconData circuitTriac = IconData(
+    0x10592,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LXRyYW5zaXN0b3ItcG5wIj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNMyAxMmg4Ii8+CiAgPHBhdGggZD0iTTExIDV2MTQiLz4KICA8cGF0aCBkPSJNMTEgOGw4IC00di0yIi8+CiAgPHBhdGggZD0iTTExIDE2bDggNHYyIi8+CiAgPHBhdGggZD0iTTE4IDE3LjVoLTRsMi40IDMuMiIvPgo8L3N2Zz4=)
+  ///
+  /// Tabler icon named "circuit-transistor-pnp".
+  static const IconData circuitTransistorPnp = IconData(
+    0x10593,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LXRyYW5zaXN0b3ItbnBuIj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNMyAxMmg4Ii8+CiAgPHBhdGggZD0iTTExIDV2MTQiLz4KICA8cGF0aCBkPSJNMTEgOGw4IC00di0yIi8+CiAgPHBhdGggZD0iTTExIDE2bDggNHYyIi8+CiAgPHBhdGggZD0iTTE1IDIwaDRsLTIuNCAtMy4yIi8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "circuit-transistor-npn".
+  static const IconData circuitTransistorNpn = IconData(
+    0x10594,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LXRyYW5zZm9ybWVyIj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNMiA0aDRhMiAyIDAgMCAxIDAgNGEyIDIgMCAwIDEgMCA0YTIgMiAwIDAgMSAwIDRhMiAyIDAgMCAxIDAgNGgtNCIvPgogIDxwYXRoIGQ9Ik0yMiA0aC00YTIgMiAwIDAgMCAwIDRhMiAyIDAgMCAwIDAgNGEyIDIgMCAwIDAgMCA0YTIgMiAwIDAgMCAwIDRoNCIvPgogIDxwYXRoIGQ9Ik0xMiA0djE2Ii8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "circuit-transformer".
+  static const IconData circuitTransformer = IconData(
+    0x10595,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LXRoeXJpc3RvciI+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTIgMTBoNiIvPgogIDxwYXRoIGQ9Ik0xNiAxMGg2Ii8+CiAgPHBhdGggZD0iTTggNWw4IDVsLTggNWwwIC0xMCIvPgogIDxwYXRoIGQ9Ik0xNiA1djEwbDQgNHYzIi8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "circuit-thyristor".
+  static const IconData circuitThyristor = IconData(
+    0x10596,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LXRoZXJtaXN0b3IiPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0yIDEyaDJsMiAtNGwzIDhsMyAtOGwzIDhsMyAtOGwxLjUgNGgyLjUiLz4KICA8cGF0aCBkPSJNMyAxOWg0bDEyIC0xMiIvPgo8L3N2Zz4=)
+  ///
+  /// Tabler icon named "circuit-thermistor".
+  static const IconData circuitThermistor = IconData(
+    0x10597,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LXRlcm1pbmFsIj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNMiAxMmgxMSIvPgogIDxwYXRoIGQ9Ik0xMyAxMmE0IDQgMCAxIDAgOCAwYTQgNCAwIDEgMCAtOCAwIi8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "circuit-terminal".
+  static const IconData circuitTerminal = IconData(
+    0x10598,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LXN3aXRjaC1kcHN0Ij4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNMiA5aDVsOCAtNCIvPgogIDxwYXRoIGQ9Ik0xNyA5aDUiLz4KICA8cGF0aCBkPSJNMiAxOWg1bDggLTQiLz4KICA8cGF0aCBkPSJNMTcgMTloNSIvPgogIDxwYXRoIGQ9Ik0xMSA3djEwIi8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "circuit-switch-dpst".
+  static const IconData circuitSwitchDpst = IconData(
+    0x10599,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LXNwZWFrZXIiPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0xNCA4aC0zYTEgMSAwIDAgMCAtMSAxdjZhMSAxIDAgMCAwIDEgMWgzIi8+CiAgPHBhdGggZD0iTTE0IDE2di04bDYgLTV2MThsLTYgLTUiLz4KICA8cGF0aCBkPSJNMyAxMGg3Ii8+CiAgPHBhdGggZD0iTTMgMTRoNyIvPgo8L3N2Zz4=)
+  ///
+  /// Tabler icon named "circuit-speaker".
+  static const IconData circuitSpeaker = IconData(
+    0x1059a,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LXNvdXJjZS1kYyI+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTUgMTJhNyA3IDAgMSAwIDE0IDBhNyA3IDAgMSAwIC0xNCAwIi8+CiAgPHBhdGggZD0iTTUgMTJoLTMiLz4KICA8cGF0aCBkPSJNMTkgMTJoMyIvPgogIDxwYXRoIGQ9Ik0xMC41IDkuNWgzIi8+CiAgPHBhdGggZD0iTTEyIDh2MyIvPgogIDxwYXRoIGQ9Ik0xMC41IDE1aDMiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "circuit-source-dc".
+  static const IconData circuitSourceDc = IconData(
+    0x1059b,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LXNvdXJjZS1jdXJyZW50Ij4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNNSAxMmE3IDcgMCAxIDAgMTQgMGE3IDcgMCAxIDAgLTE0IDAiLz4KICA8cGF0aCBkPSJNNSAxMmgtMyIvPgogIDxwYXRoIGQ9Ik0xOSAxMmgzIi8+CiAgPHBhdGggZD0iTTggMTJoOCIvPgogIDxwYXRoIGQ9Ik0xMyA5bDMgM2wtMyAzIi8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "circuit-source-current".
+  static const IconData circuitSourceCurrent = IconData(
+    0x1059c,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LXNvdXJjZS1hYyI+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTUgMTJhNyA3IDAgMSAwIDE0IDBhNyA3IDAgMSAwIC0xNCAwIi8+CiAgPHBhdGggZD0iTTIgMTJoMyIvPgogIDxwYXRoIGQ9Ik0xOSAxMmgzIi8+CiAgPHBhdGggZD0iTTkgMTJjLjYgLTIuNCAyLjQgLTIuNCAzIDBzMi40IDIuNCAzIDAiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "circuit-source-ac".
+  static const IconData circuitSourceAc = IconData(
+    0x1059d,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LXJlc2lzdG9yLXZhcmlhYmxlIj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNMiAxMmgybDIgLTRsMyA4bDMgLThsMyA4bDMgLThsMS41IDRoMi41Ii8+CiAgPHBhdGggZD0iTTUgMTlsMTQgLTE0Ii8+CiAgPHBhdGggZD0iTTE1IDVoNHY0Ii8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "circuit-resistor-variable".
+  static const IconData circuitResistorVariable = IconData(
+    0x1059e,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LXJlbGF5Ij4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNNyAxNWExIDEgMCAwIDEgMSAtMWg4YTEgMSAwIDAgMSAxIDF2NGExIDEgMCAwIDEgLTEgMWgtOGExIDEgMCAwIDEgLTEgLTFsMCAtNCIvPgogIDxwYXRoIGQ9Ik0yIDE3aDUiLz4KICA8cGF0aCBkPSJNMTcgMTdoNSIvPgogIDxwYXRoIGQ9Ik0yIDdoNWw4IC00Ii8+CiAgPHBhdGggZD0iTTE3IDdoNSIvPgogIDxwYXRoIGQ9Ik0xMiAxNHYtNCIvPgo8L3N2Zz4=)
+  ///
+  /// Tabler icon named "circuit-relay".
+  static const IconData circuitRelay = IconData(
+    0x1059f,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LXB1c2hidXR0b24tbmMiPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0yIDEyaDIiLz4KICA8cGF0aCBkPSJNMjAgMTJoMiIvPgogIDxwYXRoIGQ9Ik00IDEyYTIgMiAwIDEgMCA0IDBhMiAyIDAgMSAwIC00IDAiLz4KICA8cGF0aCBkPSJNMTYgMTJhMiAyIDAgMSAwIDQgMGEyIDIgMCAxIDAgLTQgMCIvPgogIDxwYXRoIGQ9Ik02IDE4aDEyIi8+CiAgPHBhdGggZD0iTTEyIDE4di0xMiIvPgo8L3N2Zz4=)
+  ///
+  /// Tabler icon named "circuit-pushbutton-nc".
+  static const IconData circuitPushbuttonNc = IconData(
+    0x105a0,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LXBvdGVudGlvbWV0ZXIiPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0yIDE1aDJsMiAtNGwzIDhsMyAtOGwzIDhsMyAtOGwxLjUgNGgyLjUiLz4KICA8cGF0aCBkPSJNMTIgMnY1Ii8+CiAgPHBhdGggZD0iTTkgNGwzIDNsMyAtMyIvPgo8L3N2Zz4=)
+  ///
+  /// Tabler icon named "circuit-potentiometer".
+  static const IconData circuitPotentiometer = IconData(
+    0x105a1,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LXBob3RvcmVzaXN0b3IiPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0yIDE2aDJsMiAtNGwzIDhsMyAtOGwzIDhsMyAtOGwxLjUgNGgyLjUiLz4KICA8cGF0aCBkPSJNNSAybDQgNCIvPgogIDxwYXRoIGQ9Ik05IDN2M2gtMyIvPgogIDxwYXRoIGQ9Ik0xMiAybDQgNCIvPgogIDxwYXRoIGQ9Ik0xNiAzdjNoLTMiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "circuit-photoresistor".
+  static const IconData circuitPhotoresistor = IconData(
+    0x105a2,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LXBob3RvZGlvZGUiPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0yIDE2aDYiLz4KICA8cGF0aCBkPSJNMTYgMTZoNiIvPgogIDxwYXRoIGQ9Ik04IDExbDggNWwtOCA1bDAgLTEwIi8+CiAgPHBhdGggZD0iTTE2IDExdjEwIi8+CiAgPHBhdGggZD0iTTEzIDNsLTQgNCIvPgogIDxwYXRoIGQ9Ik05IDR2M2gzIi8+CiAgPHBhdGggZD0iTTIwIDNsLTQgNCIvPgogIDxwYXRoIGQ9Ik0xNiA0djNoMyIvPgo8L3N2Zz4=)
+  ///
+  /// Tabler icon named "circuit-photodiode".
+  static const IconData circuitPhotodiode = IconData(
+    0x105a3,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LW9zY2lsbG9zY29wZSI+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTUgMTJhNyA3IDAgMSAwIDE0IDBhNyA3IDAgMSAwIC0xNCAwIi8+CiAgPHBhdGggZD0iTTUgMTJoLTMiLz4KICA8cGF0aCBkPSJNMTkgMTJoMyIvPgogIDxwYXRoIGQ9Ik05IDEzLjVsMyAtM3YzbDMgLTMiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "circuit-oscilloscope".
+  static const IconData circuitOscilloscope = IconData(
+    0x105a4,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LW9wYW1wIj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNNiA0bDEzIDhsLTEzIDhsMCAtMTYiLz4KICA8cGF0aCBkPSJNMiA4aDQiLz4KICA8cGF0aCBkPSJNMiAxNmg0Ii8+CiAgPHBhdGggZD0iTTE5IDEyaDMiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "circuit-opamp".
+  static const IconData circuitOpamp = IconData(
+    0x105a5,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LW9obW1ldGVyIj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNNSAxMmE3IDcgMCAxIDAgMTQgMGE3IDcgMCAxIDAgLTE0IDAiLz4KICA8cGF0aCBkPSJNNSAxMmgtMyIvPgogIDxwYXRoIGQ9Ik0xOSAxMmgzIi8+CiAgPHBhdGggZD0iTTkuNSAxNWgxLjV2LTEuMmEyLjggMi44IDAgMSAxIDIgMHYxLjJoMS41Ii8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "circuit-ohmmeter".
+  static const IconData circuitOhmmeter = IconData(
+    0x105a6,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LW1vc2ZldC1wIj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNMiAxMmg1Ii8+CiAgPHBhdGggZD0iTTcgN3YxMCIvPgogIDxwYXRoIGQ9Ik0xMSA2djEyIi8+CiAgPHBhdGggZD0iTTExIDhoOHYtNiIvPgogIDxwYXRoIGQ9Ik0xMSAxNmg4djYiLz4KICA8cGF0aCBkPSJNMTYgMTRsLTIgMmwyIDIiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "circuit-mosfet-p".
+  static const IconData circuitMosfetP = IconData(
+    0x105a7,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LW1vc2ZldC1uIj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNMiAxMmg1Ii8+CiAgPHBhdGggZD0iTTcgN3YxMCIvPgogIDxwYXRoIGQ9Ik0xMSA2djEyIi8+CiAgPHBhdGggZD0iTTExIDhoOHYtNiIvPgogIDxwYXRoIGQ9Ik0xMSAxNmg4djYiLz4KICA8cGF0aCBkPSJNMTUgMTRsMiAybC0yIDIiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "circuit-mosfet-n".
+  static const IconData circuitMosfetN = IconData(
+    0x105a8,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LW1pY3JvcGhvbmUiPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik03IDEyYTUgNSAwIDEgMCAxMCAwYTUgNSAwIDEgMCAtMTAgMCIvPgogIDxwYXRoIGQ9Ik0xNyA2djEyIi8+CiAgPHBhdGggZD0iTTIgMTBoNS40Ii8+CiAgPHBhdGggZD0iTTIgMTRoNS40Ii8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "circuit-microphone".
+  static const IconData circuitMicrophone = IconData(
+    0x105a9,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LWxlZCI+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTIgMTZoNiIvPgogIDxwYXRoIGQ9Ik0xNiAxNmg2Ii8+CiAgPHBhdGggZD0iTTggMTFsOCA1bC04IDVsMCAtMTAiLz4KICA8cGF0aCBkPSJNMTYgMTF2MTAiLz4KICA8cGF0aCBkPSJNOSA3bDQgLTQiLz4KICA8cGF0aCBkPSJNMTAgM2gzdjMiLz4KICA8cGF0aCBkPSJNMTYgN2w0IC00Ii8+CiAgPHBhdGggZD0iTTE3IDNoM3YzIi8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "circuit-led".
+  static const IconData circuitLed = IconData(
+    0x105aa,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LWp1bmN0aW9uIj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNMiAxMmgyMCIvPgogIDxwYXRoIGQ9Ik0xMiAydjIwIi8+CiAgPHBhdGggZD0iTTEwIDEyYTIgMiAwIDEgMCA0IDBhMiAyIDAgMSAwIC00IDAiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "circuit-junction".
+  static const IconData circuitJunction = IconData(
+    0x105ab,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LWluZHVjdG9yLWNvcmUiPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0yIDE0aDN2LTJhMiAyIDAgMSAxIDQgMHYydi0xLjVhMi41IDIuNSAwIDEgMSA1IDB2MS41di0xLjVhMi41IDIuNSAwIDEgMSA1IDB2MS41aDMiLz4KICA8cGF0aCBkPSJNNSA2aDE0Ii8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "circuit-inductor-core".
+  static const IconData circuitInductorCore = IconData(
+    0x105ac,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LWhlYXRlciI+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTIgMTJoMiIvPgogIDxwYXRoIGQ9Ik0yMCAxMmgyIi8+CiAgPHBhdGggZD0iTTQgOWExIDEgMCAwIDEgMSAtMWgxNGExIDEgMCAwIDEgMSAxdjZhMSAxIDAgMCAxIC0xIDFoLTE0YTEgMSAwIDAgMSAtMSAtMWwwIC02Ii8+CiAgPHBhdGggZD0iTTggOHY4Ii8+CiAgPHBhdGggZD0iTTEyIDh2OCIvPgogIDxwYXRoIGQ9Ik0xNiA4djgiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "circuit-heater".
+  static const IconData circuitHeater = IconData(
+    0x105ad,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LWdyb3VuZC1jaGFzc2lzIj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNMTMgMTJ2LTgiLz4KICA8cGF0aCBkPSJNNyAxMmgxMiIvPgogIDxwYXRoIGQ9Ik03IDEybC0zIDYiLz4KICA8cGF0aCBkPSJNMTMgMTJsLTMgNiIvPgogIDxwYXRoIGQ9Ik0xOSAxMmwtMyA2Ii8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "circuit-ground-chassis".
+  static const IconData circuitGroundChassis = IconData(
+    0x105ae,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LWdlbmVyYXRvciI+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTUgMTJhNyA3IDAgMSAwIDE0IDBhNyA3IDAgMSAwIC0xNCAwIi8+CiAgPHBhdGggZD0iTTUgMTJoLTMiLz4KICA8cGF0aCBkPSJNMTkgMTJoMyIvPgogIDxwYXRoIGQ9Ik0xNCA5aC0yYTIgMiAwIDAgMCAtMiAydjJhMiAyIDAgMCAwIDIgMmgydi0zaC0xIi8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "circuit-generator".
+  static const IconData circuitGenerator = IconData(
+    0x105af,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LWdhbHZhbm9tZXRlciI+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTUgMTJhNyA3IDAgMSAwIDE0IDBhNyA3IDAgMSAwIC0xNCAwIi8+CiAgPHBhdGggZD0iTTUgMTJoLTMiLz4KICA8cGF0aCBkPSJNMTkgMTJoMyIvPgogIDxwYXRoIGQ9Ik05IDE1bDYgLTYiLz4KICA8cGF0aCBkPSJNMTIgOWgzdjMiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "circuit-galvanometer".
+  static const IconData circuitGalvanometer = IconData(
+    0x105b0,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LWZ1c2UiPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0yIDEyaDIwIi8+CiAgPHBhdGggZD0iTTUgOWExIDEgMCAwIDEgMSAtMWgxMmExIDEgMCAwIDEgMSAxdjZhMSAxIDAgMCAxIC0xIDFoLTEyYTEgMSAwIDAgMSAtMSAtMWwwIC02Ii8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "circuit-fuse".
+  static const IconData circuitFuse = IconData(
+    0x105b1,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LWRpb2RlLXNjaG90dGt5Ij4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNMiAxMmg2Ii8+CiAgPHBhdGggZD0iTTE2IDEyaDYiLz4KICA8cGF0aCBkPSJNOCA3bDggNWwtOCA1bDAgLTEwIi8+CiAgPHBhdGggZD0iTTE5IDd2LTJoLTN2MTRoLTN2LTIiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "circuit-diode-schottky".
+  static const IconData circuitDiodeSchottky = IconData(
+    0x105b2,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LWNyeXN0YWwiPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0yIDEyaDQiLz4KICA8cGF0aCBkPSJNMTggMTJoNCIvPgogIDxwYXRoIGQ9Ik02IDd2MTAiLz4KICA8cGF0aCBkPSJNMTggN3YxMCIvPgogIDxwYXRoIGQ9Ik0xMCA3YTEgMSAwIDAgMSAxIC0xaDJhMSAxIDAgMCAxIDEgMXYxMGExIDEgMCAwIDEgLTEgMWgtMmExIDEgMCAwIDEgLTEgLTFsMCAtMTAiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "circuit-crystal".
+  static const IconData circuitCrystal = IconData(
+    0x105b3,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LWNhcGFjaXRvci12YXJpYWJsZSI+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTIgMTJoOCIvPgogIDxwYXRoIGQ9Ik0xNCAxMmg4Ii8+CiAgPHBhdGggZD0iTTEwIDd2MTAiLz4KICA8cGF0aCBkPSJNMTQgN3YxMCIvPgogIDxwYXRoIGQ9Ik01IDE5bDE0IC0xNCIvPgogIDxwYXRoIGQ9Ik0xNSA1aDR2NCIvPgo8L3N2Zz4=)
+  ///
+  /// Tabler icon named "circuit-capacitor-variable".
+  static const IconData circuitCapacitorVariable = IconData(
+    0x105b4,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LWJ1enplciI+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTQgMTNhOCA4IDAgMCAxIDE2IDBoLTE2Ii8+CiAgPHBhdGggZD0iTTkgMTN2NyIvPgogIDxwYXRoIGQ9Ik0xNSAxM3Y3Ii8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "circuit-buzzer".
+  static const IconData circuitBuzzer = IconData(
+    0x105b5,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LWJyZWFrZXIiPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0yIDEyaDVsOCAtNiIvPgogIDxwYXRoIGQ9Ik0xNyAxMmg1Ii8+CiAgPHBhdGggZD0iTTE1IDEwbDQgNCIvPgogIDxwYXRoIGQ9Ik0xOSAxMGwtNCA0Ii8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "circuit-breaker".
+  static const IconData circuitBreaker = IconData(
+    0x105b6,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jaXJjdWl0LWFudGVubmEiPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0xMiAyMXYtMTgiLz4KICA8cGF0aCBkPSJNNSAzbDcgN2w3IC03Ii8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "circuit-antenna".
+  static const IconData circuitAntenna = IconData(
+    0x105b7,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci13b3JsZC1haSI+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTIwLjk0NSAxMWMtLjQ5NyAtNC41IC00LjMxMiAtOCAtOC45NDUgLThjLTQuOTcxIDAgLTkgNC4wMjkgLTkgOWMwIDQuMjgzIDIuOTkyIDcuODY4IDcgOC43NzciLz4KICA8cGF0aCBkPSJNMy42IDloMTYuOCIvPgogIDxwYXRoIGQ9Ik0zLjYgMTVoNi43NDEiLz4KICA8cGF0aCBkPSJNMTEuNSAzYy0yLjgzIDQuNTM1IC0zLjMzIDEwLjA3IC0xLjUgMTQuOTU4Ii8+CiAgPHBhdGggZD0iTTEyLjUgM2MxLjU0OSAyLjQ4MiAyLjQgNS4yNjMgMi41NTMgOC4wNzQiLz4KICA8cGF0aCBkPSJNMTQgMjF2LTRhMiAyIDAgMSAxIDQgMHY0Ii8+CiAgPHBhdGggZD0iTTE0IDE5aDQiLz4KICA8cGF0aCBkPSJNMjEgMTV2NiIvPgo8L3N2Zz4=)
+  ///
+  /// Tabler icon named "world-ai".
+  static const IconData worldAi = IconData(
+    0x105b8,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci11c2Vycy1haSI+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTUgN2E0IDQgMCAxIDAgOCAwYTQgNCAwIDEgMCAtOCAwIi8+CiAgPHBhdGggZD0iTTMgMjF2LTJjMCAtMi4yMDkgMS43OTEgLTQgNCAtNGgzLjM0MSIvPgogIDxwYXRoIGQ9Ik0xNiAzLjEzYTQgNCAwIDAgMSAwIDcuNzUiLz4KICA8cGF0aCBkPSJNMTQgMjF2LTRhMiAyIDAgMSAxIDQgMHY0Ii8+CiAgPHBhdGggZD0iTTE0IDE5aDQiLz4KICA8cGF0aCBkPSJNMjEgMTV2NiIvPgo8L3N2Zz4=)
+  ///
+  /// Tabler icon named "users-ai".
+  static const IconData usersAi = IconData(
+    0x105b9,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci11c2VyLWFpIj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNOCA3YTQgNCAwIDEgMCA4IDBhNCA0IDAgMCAwIC04IDAiLz4KICA8cGF0aCBkPSJNNiAyMXYtMmMwIC0yLjIwOSAxLjc5MSAtNCA0IC00aC4zNDEiLz4KICA8cGF0aCBkPSJNMTQgMjF2LTRhMiAyIDAgMSAxIDQgMHY0Ii8+CiAgPHBhdGggZD0iTTE0IDE5aDQiLz4KICA8cGF0aCBkPSJNMjEgMTV2NiIvPgo8L3N2Zz4=)
+  ///
+  /// Tabler icon named "user-ai".
+  static const IconData userAi = IconData(
+    0x105ba,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci10ZXJtaW5hbC1haSI+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTUgN2w1IDVsLTUgNSIvPgogIDxwYXRoIGQ9Ik0xNCAyMXYtNGEyIDIgMCAxIDEgNCAwdjQiLz4KICA8cGF0aCBkPSJNMTQgMTloNCIvPgogIDxwYXRoIGQ9Ik0yMSAxNXY2Ii8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "terminal-ai".
+  static const IconData terminalAi = IconData(
+    0x105bb,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci10YWJsZS1haSI+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTEwIDIxaC01Yy0xLjEwNSAwIC0yIC0uODk1IC0yIC0ydi0xNGMwIC0xLjEwNSAuODk1IC0yIDIgLTJoMTRjMS4xMDUgMCAyIC44OTUgMiAydjYiLz4KICA8cGF0aCBkPSJNMyAxMGgxOCIvPgogIDxwYXRoIGQ9Ik0xMCAzdjE0Ii8+CiAgPHBhdGggZD0iTTE0IDIxdi00YTIgMiAwIDEgMSA0IDB2NCIvPgogIDxwYXRoIGQ9Ik0xNCAxOWg0Ii8+CiAgPHBhdGggZD0iTTIxIDE1djYiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "table-ai".
+  static const IconData tableAi = IconData(
+    0x105bc,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1zZWxlY3Rvci1vZmYiPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0xMC41IDYuNWwxLjUgLTEuNWw0IDQiLz4KICA8cGF0aCBkPSJNMTMuNSAxNy41bC0xLjUgMS41bC00IC00Ii8+CiAgPHBhdGggZD0iTTMgM2wxOCAxOCIvPgo8L3N2Zz4=)
+  ///
+  /// Tabler icon named "selector-off".
+  static const IconData selectorOff = IconData(
+    0x105bd,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1yb2JvdC1haSI+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTEyLjY4MiAxMmgtNC42ODJjLTEuMTA1IDAgLTIgLS44OTUgLTIgLTJ2LTRjMCAtMS4xMDUgLjg5NSAtMiAyIC0yaDhjMS4xMDUgMCAyIC44OTUgMiAydjRjMCAuNDU2IC0uMTUzIC44NzcgLS40MSAxLjIxMyIvPgogIDxwYXRoIGQ9Ik0xMiAydjIiLz4KICA8cGF0aCBkPSJNOSAxMnY5Ii8+CiAgPHBhdGggZD0iTTUgMTZsNCAtMiIvPgogIDxwYXRoIGQ9Ik05IDE4aDEiLz4KICA8cGF0aCBkPSJNMTAgOHYuMDEiLz4KICA8cGF0aCBkPSJNMTQgOHYuMDEiLz4KICA8cGF0aCBkPSJNMTQgMjF2LTRhMiAyIDAgMSAxIDQgMHY0Ii8+CiAgPHBhdGggZD0iTTE0IDE5aDQiLz4KICA8cGF0aCBkPSJNMjEgMTV2NiIvPgo8L3N2Zz4=)
+  ///
+  /// Tabler icon named "robot-ai".
+  static const IconData robotAi = IconData(
+    0x105be,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1xci1jb2RlLWZyYW1lIj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNNCA3di0xYTIgMiAwIDAgMSAyIC0yaDIiLz4KICA8cGF0aCBkPSJNNCAxN3YxYTIgMiAwIDAgMCAyIDJoMiIvPgogIDxwYXRoIGQ9Ik0xNiA0aDJhMiAyIDAgMCAxIDIgMnYxIi8+CiAgPHBhdGggZD0iTTE2IDIwaDJhMiAyIDAgMCAwIDIgLTJ2LTEiLz4KICA8cGF0aCBkPSJNNy41IDcuNWgyLjV2Mi41aC0yLjVsMCAtMi41Ii8+CiAgPHBhdGggZD0iTTE0IDcuNWgyLjV2Mi41aC0yLjVsMCAtMi41Ii8+CiAgPHBhdGggZD0iTTcuNSAxNGgyLjV2Mi41aC0yLjVsMCAtMi41Ii8+CiAgPHBhdGggZD0iTTE0IDE0djIuNWgyLjUiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "qr-code-frame".
+  static const IconData qrCodeFrame = IconData(
+    0x105bf,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1ub3Rlcy1haSI+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTEwIDIxaC0zYy0xLjEwNSAwIC0yIC0uODk1IC0yIC0ydi0xNGMwIC0xLjEwNSAuODk1IC0yIDIgLTJoMTBjMS4xMDUgMCAyIC44OTUgMiAydjYuNTM1Ii8+CiAgPHBhdGggZD0iTTkgN2w2IDAiLz4KICA8cGF0aCBkPSJNOSAxMWw2IDAiLz4KICA8cGF0aCBkPSJNOSAxNWgxLjM0MSIvPgogIDxwYXRoIGQ9Ik0xNCAyMXYtNGEyIDIgMCAxIDEgNCAwdjQiLz4KICA8cGF0aCBkPSJNMTQgMTloNCIvPgogIDxwYXRoIGQ9Ik0yMSAxNXY2Ii8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "notes-ai".
+  static const IconData notesAi = IconData(
+    0x105c0,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1tdXNpYy1haSI+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTMgMTdhMyAzIDAgMSAwIDYgMGEzIDMgMCAwIDAgLTYgMCIvPgogIDxwYXRoIGQ9Ik05IDE3di0xM2gxMHY3LjUzNSIvPgogIDxwYXRoIGQ9Ik05IDhoMTAiLz4KICA8cGF0aCBkPSJNMTQgMjF2LTRhMiAyIDAgMSAxIDQgMHY0Ii8+CiAgPHBhdGggZD0iTTE0IDE5aDQiLz4KICA8cGF0aCBkPSJNMjEgMTV2NiIvPgo8L3N2Zz4=)
+  ///
+  /// Tabler icon named "music-ai".
+  static const IconData musicAi = IconData(
+    0x105c1,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1tdXNjbGUtYmljZXAiPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik05IDE1LjVjMSAtMi4zIDEuNCAtNC44IDEgLTcuNWgxLjVhMi41IDIuNSAwIDAgMCAwIC01aC0yLjZhMyAzIDAgMCAwIC0yLjggMS45Yy0xLjYgMy45IC0zLjEgOCAtMy4xIDExLjZjMCAzIDMuNSA0LjUgOC41IDQuNWM1LjUgMCA5LjUgLTEgOS41IC01YzAgLTIuNyAtMS43IC00LjUgLTMuNyAtNC41Yy0uOCAwIC0xLjUgLjIgLTIuMSAuN2MtMi4yIC0xLjQgLTQuNyAtLjcgLTYuMiAzLjMiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "muscle-bicep".
+  static const IconData muscleBicep = IconData(
+    0x105c2,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1saXN0LWFpIj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNOSA2bDExIDAiLz4KICA8cGF0aCBkPSJNOSAxMmgzLjY4MiIvPgogIDxwYXRoIGQ9Ik05IDE4aDEiLz4KICA8cGF0aCBkPSJNNSA2bDAgLjAxIi8+CiAgPHBhdGggZD0iTTUgMTJsMCAuMDEiLz4KICA8cGF0aCBkPSJNNSAxOGwwIC4wMSIvPgogIDxwYXRoIGQ9Ik0xNCAyMXYtNGEyIDIgMCAxIDEgNCAwdjQiLz4KICA8cGF0aCBkPSJNMTQgMTloNCIvPgogIDxwYXRoIGQ9Ik0yMSAxNXY2Ii8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "list-ai".
+  static const IconData listAi = IconData(
+    0x105c3,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1maWxlLWV5ZSI+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTE0IDN2NGExIDEgMCAwIDAgMSAxaDQiLz4KICA8cGF0aCBkPSJNMTEgMjFoLTRhMiAyIDAgMCAxIC0yIC0ydi0xNGEyIDIgMCAwIDEgMiAtMmg3bDUgNXY0Ii8+CiAgPHBhdGggZD0iTTIyIDE4LjVjLTEuMiAyIC0yLjUgMyAtNC41IDNzLTMuMyAtMSAtNC41IC0zYzEuMiAtMiAyLjUgLTMgNC41IC0zczMuMyAxIDQuNSAzIi8+CiAgPHBhdGggZD0iTTE3LjUgMTguNXYuMDEiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "file-eye".
+  static const IconData fileEye = IconData(
+    0x105c4,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1leWUtZmlsZSI+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTEwIDEyYTIgMiAwIDEgMCA0IDBhMiAyIDAgMCAwIC00IDAiLz4KICA8cGF0aCBkPSJNMTEuMTAyIDE3Ljk1N2MtMy4yMDQgLS4zMDcgLTUuOTA0IC0yLjI5NCAtOC4xMDIgLTUuOTU3YzIuNCAtNCA1LjQgLTYgOSAtNmMzLjMyNiAwIDYuMTQgMS43MDcgOC40NDIgNS4xMjIiLz4KICA8cGF0aCBkPSJNMTcgMTVoMi41bDIuNSAyLjV2My41YTEgMSAwIDAgMSAtMSAxaC00YTEgMSAwIDAgMSAtMSAtMXYtNWExIDEgMCAwIDEgMSAtMSIvPgo8L3N2Zz4=)
+  ///
+  /// Tabler icon named "eye-file".
+  static const IconData eyeFile = IconData(
+    0x105c5,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1kYXRhYmFzZS1haSI+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTQgNmE4IDMgMCAxIDAgMTYgMGE4IDMgMCAxIDAgLTE2IDAiLz4KICA8cGF0aCBkPSJNNCA2djZjMCAxLjQ0NyAyLjczIDIuNjU0IDYuMzY0IDIuOTM3Ii8+CiAgPHBhdGggZD0iTTIwIDExLjEyNnYtNS4xMjYiLz4KICA8cGF0aCBkPSJNNCAxMnY2YzAgMS4zOTggMi41NSAyLjU3MiA2IDIuOTA1Ii8+CiAgPHBhdGggZD0iTTE0IDIxdi00YTIgMiAwIDEgMSA0IDB2NCIvPgogIDxwYXRoIGQ9Ik0xNCAxOWg0Ii8+CiAgPHBhdGggZD0iTTIxIDE1djYiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "database-ai".
+  static const IconData databaseAi = IconData(
+    0x105c6,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1jYWxlbmRhci1haSI+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTEwIDIxaC00Yy0xLjEwNSAwIC0yIC0uODk1IC0yIC0ydi0xMmMwIC0xLjEwNSAuODk1IC0yIDIgLTJoMTJjMS4xMDUgMCAyIC44OTUgMiAydjQuMTI2Ii8+CiAgPHBhdGggZD0iTTE2IDN2NCIvPgogIDxwYXRoIGQ9Ik04IDN2NCIvPgogIDxwYXRoIGQ9Ik00IDExaDEyaDQiLz4KICA8cGF0aCBkPSJNMTQgMjF2LTRhMiAyIDAgMSAxIDQgMHY0Ii8+CiAgPHBhdGggZD0iTTE0IDE5aDQiLz4KICA8cGF0aCBkPSJNMjEgMTV2NiIvPgo8L3N2Zz4=)
+  ///
+  /// Tabler icon named "calendar-ai".
+  static const IconData calendarAi = IconData(
+    0x105c7,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1ib29rLWFpIj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNMyAxOWMyLjE0NyAtMS4yMzkgNC42NzcgLTEuNTIzIDcgLS44NTIiLz4KICA8cGF0aCBkPSJNMyA2YTkgOSAwIDAgMSA5IDBhOSA5IDAgMCAxIDkgMCIvPgogIDxwYXRoIGQ9Ik0zIDZsMCAxMyIvPgogIDxwYXRoIGQ9Ik0xMiA2djYuNTI4Ii8+CiAgPHBhdGggZD0iTTIxIDZ2NSIvPgogIDxwYXRoIGQ9Ik0xNCAyMXYtNGEyIDIgMCAxIDEgNCAwdjQiLz4KICA8cGF0aCBkPSJNMTQgMTloNCIvPgogIDxwYXRoIGQ9Ik0yMSAxNXY2Ii8+Cjwvc3ZnPg==)
+  ///
+  /// Tabler icon named "book-ai".
+  static const IconData bookAi = IconData(
+    0x105c8,
+    fontFamily: 'TablerIcons',
+    fontPackage: 'tabler_icons',
+  );
+
+  /// ![Icon](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImdyYXkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0iaWNvbiBpY29uLXRhYmxlciBpY29ucy10YWJsZXItb3V0bGluZSBpY29uLXRhYmxlci1iYXJjb2RlLWJhcnMiPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0zIDV2MTQiLz4KICA8cGF0aCBkPSJNNiA1djE0Ii8+CiAgPHBhdGggZD0iTTEwIDVoLTF2MTRoMXYtMTQiLz4KICA8cGF0aCBkPSJNMTMgNXYxNCIvPgogIDxwYXRoIGQ9Ik0xNyA1aC0xdjE0aDF2LTE0Ii8+CiAgPHBhdGggZD0iTTIwIDV2MTQiLz4KPC9zdmc+)
+  ///
+  /// Tabler icon named "barcode-bars".
+  static const IconData barcodeBars = IconData(
+    0x105c9,
     fontFamily: 'TablerIcons',
     fontPackage: 'tabler_icons',
   );
@@ -67330,7 +67996,6 @@ abstract final class TablerIcons {
     zsh,
     worldMapOff,
     snail,
-    pencilRuler,
     opacity,
     mcp,
     mapPinsOff,
@@ -67702,6 +68367,81 @@ abstract final class TablerIcons {
     borderAllOpenRight,
     borderAllOpenLeft,
     borderAllOpenBottom,
+    uranus,
+    selfHosting,
+    saturn,
+    pluto,
+    neptune,
+    mercury,
+    lunarNode,
+    jupiter,
+    faucet,
+    conjunction,
+    brandNginx,
+    brandLinux,
+    brandLinuxMint,
+    brandKaliLinux,
+    brandFedora,
+    brandBash,
+    brandArchLinux,
+    circuitWireCrossing,
+    circuitWattmeter,
+    circuitTriac,
+    circuitTransistorPnp,
+    circuitTransistorNpn,
+    circuitTransformer,
+    circuitThyristor,
+    circuitThermistor,
+    circuitTerminal,
+    circuitSwitchDpst,
+    circuitSpeaker,
+    circuitSourceDc,
+    circuitSourceCurrent,
+    circuitSourceAc,
+    circuitResistorVariable,
+    circuitRelay,
+    circuitPushbuttonNc,
+    circuitPotentiometer,
+    circuitPhotoresistor,
+    circuitPhotodiode,
+    circuitOscilloscope,
+    circuitOpamp,
+    circuitOhmmeter,
+    circuitMosfetP,
+    circuitMosfetN,
+    circuitMicrophone,
+    circuitLed,
+    circuitJunction,
+    circuitInductorCore,
+    circuitHeater,
+    circuitGroundChassis,
+    circuitGenerator,
+    circuitGalvanometer,
+    circuitFuse,
+    circuitDiodeSchottky,
+    circuitCrystal,
+    circuitCapacitorVariable,
+    circuitBuzzer,
+    circuitBreaker,
+    circuitAntenna,
+    worldAi,
+    usersAi,
+    userAi,
+    terminalAi,
+    tableAi,
+    selectorOff,
+    robotAi,
+    qrCodeFrame,
+    notesAi,
+    musicAi,
+    muscleBicep,
+    listAi,
+    fileEye,
+    eyeFile,
+    databaseAi,
+    calendarAi,
+    bookAi,
+    barcodeBars,
     droplet_filled,
     shieldHalf_filled,
     badge_filled,
