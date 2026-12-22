@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.57.0](https://github.com/snapsl/flutter_icons/compare/lucide_icons-v0.56.0...lucide_icons-v0.57.0) (2026-12-22)
+
+
+### Features
+
+* **lucide_icons:** update icons and font assets to v1.94.0 ([#614](https://github.com/snapsl/flutter_icons/issues/614)) ([a6bde97](https://github.com/snapsl/flutter_icons/commit/a6bde977d3d11dd19c2b65b78d130966ffa38730))
+
 ## [0.56.0](https://github.com/snapsl/flutter_icons/compare/lucide_icons-v0.55.0...lucide_icons-v0.56.0) (2026-12-15)
 
 
